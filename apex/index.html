@@ -38,7 +38,7 @@
     .hero h1 em{color:var(--o);font-style:normal;white-space:nowrap}
     .hero p{font-size:18px;color:rgba(255,255,255,.85);max-width:680px;margin:0 auto 36px;line-height:1.7}
     .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:44px}
-    .tag{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:12px;font-weight:600;padding:5px 18px;border-radius:20px;letter-spacing:.4px}
+    .tag{color:#DCE6EE;font-size:14px;font-weight:600;padding:0 12px;border-left:1px solid rgba(255,255,255,.35)}.tag:first-child{border-left:0}
     .btn{display:inline-block;background:var(--o);color:#fff;font-size:15px;font-weight:bold;padding:15px 40px;border-radius:4px;text-decoration:none;letter-spacing:.2px;border:none;cursor:pointer;font-family:inherit;line-height:1.4}
     .btn:hover{background:#d97a0f}
 
@@ -66,7 +66,7 @@
     .chip.c{background:#fff3e0;color:#b86800}
 
     a.card{display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
-    a.card:hover{box-shadow:0 6px 24px rgba(33,86,117,.14);transform:translateY(-2px)}
+    a
     a.card p{flex:1}
     a.card .chip{align-self:flex-start}
     .view-link{font-size:13px;font-weight:600;color:var(--o);margin-top:16px;display:block}
@@ -260,16 +260,21 @@
 .v3 .flow div:nth-child(3) h3{color:#fff}
 .v3 .flow p{font-size:15px;line-height:1.6;color:var(--mut)}
 .v3 .flow div:nth-child(3) p{color:#DCE6EE}
+.v3 .laws a{color:var(--t);border-bottom:2px solid var(--o);padding-bottom:1px}
 .v3 .laws{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:17px;font-weight:700;color:var(--t)}
 .v3 .academy{background:var(--pale);margin-top:96px}
-.v3 .academy .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
-.v3 .academy a.go{color:var(--t);font-weight:700;font-size:16px;border-bottom:2px solid var(--t);padding-bottom:3px}
+
+.v3 .academy .acad{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;padding-top:48px;padding-bottom:48px;color:inherit}
+.v3 .acad-h{font-size:30px;line-height:1.15;font-weight:700;color:var(--t)}
+.v3 .acad-btn{background:var(--o);color:#fff;font-weight:700;font-size:17px;padding:18px 32px;border-radius:4px;white-space:nowrap}
+.v3 .acad:hover .acad-h{text-decoration:underline;text-underline-offset:5px}
+.v3 .acad:hover .acad-btn{background:#d97a0f}
 .v3 .book{background:linear-gradient(150deg,#162f40 0%,#215675 55%,#2d6e94 100%);color:#fff}
 .v3 .book .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:32px;padding-top:72px;padding-bottom:72px}
 .v3 .book h2{color:#fff;max-width:20ch}
 .v3 .book a{background:var(--o);color:#fff;font-weight:700;font-size:17px;padding:18px 32px;border-radius:4px}
 .v3 a:focus-visible{outline:3px solid var(--o);outline-offset:3px}
-@media(max-width:900px){.v3 .split,.v3 .academy .wrap{grid-template-columns:1fr;gap:28px}.v3 .outcomes div{grid-template-columns:1fr;gap:8px}
+@media(max-width:900px){.v3 .split,.v3 .academy .acad{grid-template-columns:1fr;gap:28px}.v3 .outcomes div{grid-template-columns:1fr;gap:8px}
 .v3 .life{grid-template-columns:1fr;margin-top:40px}.v3 .life::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}
 .v3 .life a{padding:0 0 32px 44px}.v3 .life a::before{left:0}.v3 .life a.run{border-left:0;padding-left:44px;margin-left:0}.v3 .life a.run::before{left:0}.v3 .life-cap{display:none}
 .v3 .flow{grid-template-columns:1fr}.v3 .flow div,.v3 .flow div:first-child,.v3 .flow div:nth-child(3){clip-path:none;margin:0;padding:28px;min-height:0}
@@ -313,20 +318,20 @@
 <h2>One system, three steps</h2>
 <div class="flow">
 <div><h3>We build</h3><p>Resilience, cyber and information security, supply-chain security, trustworthy AI and risk transparency.</p></div>
-<div><h3>Covering your obligations</h3><p class="laws"><span>NIS2</span><span>DORA</span><span>GDPR</span><span>EU AI Act</span></p></div>
+<div><h3>Covering your obligations</h3><p class="laws"><a href="/nis2.html">NIS2</a><a href="/dora.html">DORA</a><a href="/gdpr.html">GDPR</a><a href="/eu-ai-act.html">EU AI Act</a></p></div>
 <div><h3>Governed and lived</h3><p>Clear roles and reporting, risks analysed and treated, one integrated management system your teams use every day.</p></div>
 </div>
 </section>
 
 <section id="academy" class="academy">
-<div class="wrap">
+<a class="wrap acad" href="/training/index.html">
 <img src="https://assets.nexgenio.com/PECB/pecb-authorized-partner.png" alt="PECB Authorized Training Partner" width="120" height="120">
-<div style="display:flex;flex-direction:column;gap:10px">
-<h2 style="font-size:30px">NexGenio Academy: PECB certification training</h2>
-<p class="lead" style="font-size:17px">Live online and self-paced courses for ISO standards, NIS2, DORA and AI governance.</p>
-</div>
-<a class="go" href="/training/index.html">Explore the Academy</a>
-</div>
+<span style="display:flex;flex-direction:column;gap:10px">
+<span class="acad-h">NexGenio Academy: PECB certification training</span>
+<span class="lead" style="font-size:17px">Live online and self-paced courses for ISO standards, NIS2, DORA and AI governance.</span>
+</span>
+<span class="acad-btn">Explore the Academy</span>
+</a>
 </section>
 
 <section id="book" class="book" style="margin-top:0">
