@@ -12,13 +12,7 @@
     "vatNote": "excl. VAT",
     "badge": "https://assets.nexgenio.com/PECB/course-badges/iso-27001-lead-implementer.png",
     "promoLabel": "LAUNCH PRICE",
-    "cohorts": [
-      {
-        "start": "2026-11-02",
-        "end": "2026-11-06",
-        "stripeLink": "https://buy.stripe.com/fZu6oz8tr2re74RgWZ0Ba0o"
-      }
-    ],
+    "cohorts": [],
     "cpdCredits": "31",
     "examNote": "PECB certification exam included (3 hours, 7 domains)"
   },
@@ -35,13 +29,7 @@
     "vatNote": "excl. VAT",
     "badge": "https://assets.nexgenio.com/PECB/course-badges/dora-lead-manager.png",
     "promoLabel": "LAUNCH PRICE",
-    "cohorts": [
-      {
-        "start": "2026-12-14",
-        "end": "2026-12-18",
-        "stripeLink": "https://buy.stripe.com/9B67sD5hf8PC74R7mp0Ba0p"
-      }
-    ],
+    "cohorts": [],
     "cpdCredits": "31",
     "examNote": "PECB certification exam included (3 hours, 5 domains)"
   },
@@ -58,13 +46,7 @@
     "vatNote": "excl. VAT",
     "badge": "https://assets.nexgenio.com/PECB/course-badges/iso-42001-lead-implementer.png",
     "promoLabel": "LAUNCH PRICE",
-    "cohorts": [
-      {
-        "start": "2026-11-30",
-        "end": "2026-12-04",
-        "stripeLink": "https://buy.stripe.com/aFaaEP3978PCdtf7mp0Ba0r"
-      }
-    ],
+    "cohorts": [],
     "cpdCredits": "31",
     "examNote": "PECB certification exam included (3 hours, 6 domains)"
   },
@@ -81,13 +63,7 @@
     "vatNote": "excl. VAT",
     "badge": "https://assets.nexgenio.com/PECB/course-badges/nis-2-directive-lead-implementer.png",
     "promoLabel": "LAUNCH PRICE",
-    "cohorts": [
-      {
-        "start": "2026-11-23",
-        "end": "2026-11-27",
-        "stripeLink": "https://buy.stripe.com/bJe3cn5hf0j6ah3cGJ0Ba0q"
-      }
-    ],
+    "cohorts": [],
     "cpdCredits": "31",
     "examNote": "PECB certification exam included (3 hours, 6 domains)"
   }
