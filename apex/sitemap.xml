@@ -11,6 +11,11 @@
 <url><loc>https://nexgenio.com/integration.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
 <url><loc>https://nexgenio.com/pentesting.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
 <url><loc>https://nexgenio.com/soc.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://nexgenio.com/iso-27001.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://nexgenio.com/iso-22301.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://nexgenio.com/iso-42001.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://nexgenio.com/gdpr.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+<url><loc>https://nexgenio.com/eu-ai-act.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
 <url><loc>https://nexgenio.com/vciso.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
 <url><loc>https://nexgenio.com/nis2.html</loc><lastmod>2026-10-11</lastmod><priority>0.9</priority></url>
 <url><loc>https://nexgenio.com/nis2-training.html</loc><lastmod>2026-10-11</lastmod><priority>0.9</priority></url>
@@ -40,4 +45,5 @@
 <url><loc>https://nexgenio.com/training/isa-iec-62443-lead-implementer.html</loc><lastmod>2026-10-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://nexgenio.com/legal/privacy.html</loc><lastmod>2026-10-10</lastmod><priority>0.3</priority></url>
 <url><loc>https://nexgenio.com/legal/terms.html</loc><lastmod>2026-10-10</lastmod><priority>0.3</priority></url>
+  <url><loc>https://nexgenio.com/impressum.html</loc><lastmod>2026-12-11</lastmod><priority>0.3</priority></url>
 </urlset>
