@@ -119,6 +119,7 @@ export const baseNav = `<!-- NAV -->${navAlignCss}
       <a href="/">Home</a>
       <a href="/training/index.html">Academy</a>
       <a href="/insights/index.html">Insights</a>
+      <a href="/about.html">About</a>
       <a href="/#contact">Contact</a>
     </nav>
     <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -127,6 +128,7 @@ export const baseNav = `<!-- NAV -->${navAlignCss}
     <a href="/">Home</a>
     <a href="/training/index.html">Academy</a>
     <a href="/insights/index.html">Insights</a>
+      <a href="/about.html">About</a>
     <a href="/#contact">Contact</a>
   </div>
 </header>
@@ -144,6 +146,7 @@ export const trainingNav = `<!-- NAV -->${navAlignCss}
       <a href="/">Home</a>
       <a href="/training/index.html">Academy</a>
       <a href="/insights/index.html">Insights</a>
+      <a href="/about.html">About</a>
       <a href="/#contact">Contact</a>
     </nav>
     <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -152,6 +155,7 @@ export const trainingNav = `<!-- NAV -->${navAlignCss}
     <a href="/">Home</a>
     <a href="/training/index.html">Academy</a>
     <a href="/insights/index.html">Insights</a>
+      <a href="/about.html">About</a>
     <a href="/#contact">Contact</a>
   </div>
 </header>
