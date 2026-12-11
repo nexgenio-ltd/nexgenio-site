@@ -270,7 +270,7 @@
 .lf .lf-t p{font-size:16px;line-height:1.65;color:#1B2A38;margin:0 0 10px}
 .lf form{background:#EEF3F6;border-top:4px solid #F08019;padding:26px 28px}
 .lf label{display:block;font-size:14px;font-weight:700;color:#215675;margin:0 0 6px}
-.lf input[type=text],.lf input[type=email]{width:100%;box-sizing:border-box;font:inherit;font-size:15px;padding:11px 12px;border:1px solid #D3DAE0;border-radius:4px;background:#fff;margin-bottom:16px}
+.lf input[type=text],.lf input[type=email],.lf select,.lf textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;padding:11px 12px;border:1px solid #D3DAE0;border-radius:4px;background:#fff;margin-bottom:16px}
 .lf input:focus{outline:2px solid #2d6e94;outline-offset:1px}
 .lf .lf-c{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5;color:#4A5A69;margin:4px 0 18px}
 .lf .lf-c input{margin-top:3px;flex:0 0 auto;width:17px;height:17px}
@@ -283,14 +283,13 @@
 .lf .lf-ok{color:#3C9A00}.lf .lf-err{color:#b3261e}
 @media(max-width:820px){.lf{grid-template-columns:1fr;gap:24px}}
 </style>
-<section id="updates">
+<section id="request">
   <div class="inn" style="max-width:1140px">
     <div class="lf">
       <div class="lf-t">
-        <div class="sl">Stay informed</div>
-        <h2>Post-quantum updates for your organisation</h2>
-        <p>Receive our updates on post-quantum migration: new guidance from European and US authorities, deadlines that matter for your planning, and practical steps for your inventory and roadmap.</p>
-        <p>Leave your details and we will also get in touch to talk about where your organisation stands.</p>
+        <div class="sl">Your migration</div>
+        <h2>Where does your organisation stand?</h2>
+        <p>Tell us your deadline and which systems need action first. We come back to you with a proposal for scope, inventory and roadmap.</p>
       </div>
       <form id="pq-form" novalidate>
         <label for="pq-name">Name</label>
@@ -299,9 +298,15 @@
         <input id="pq-email" name="email" type="email" autocomplete="email" required>
         <label for="pq-company">Company</label>
         <input id="pq-company" name="company" type="text" autocomplete="organization" required>
+        <label for="pq-stage">Current status</label>
+        <select id="pq-stage" name="stage" required><option value="">Please choose</option><option>No cryptographic inventory yet</option><option>Inventory started</option><option>Inventory done, roadmap needed</option><option>Roadmap done, migration to run</option></select>
+        <label for="pq-deadline">By when must the migration be done?</label>
+        <select id="pq-deadline" name="deadline" required><option value="">Please choose</option><option>Within 6 months</option><option>Within 12 months</option><option>By end of 2028</option><option>By end of 2030</option><option>Not yet set</option></select>
+        <label for="pq-critical">Critical systems that need action first</label>
+        <textarea id="pq-critical" name="critical" rows="3" maxlength="1000" placeholder="For example payment systems, partner connections, long-lived customer data"></textarea>
         <div class="lf-hp" aria-hidden="true"><label for="pq-web">Website</label><input id="pq-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-        <div class="lf-c"><input id="pq-consent" name="consent" type="checkbox" required><label for="pq-consent" style="font-weight:400;color:#4A5A69;font-size:13.5px;margin:0">I agree that NexGenio may send me updates on post-quantum migration and contact me about its services. I can unsubscribe at any time. Details in the <a href="/legal/privacy.html#updates" target="_blank" rel="noopener">privacy policy</a>.</label></div>
-        <button type="submit">Get post-quantum updates</button>
+        <div class="lf-c"><input id="pq-consent" name="consent" type="checkbox" required><label for="pq-consent" style="font-weight:400;color:#4A5A69;font-size:13.5px;margin:0">I agree that NexGenio may use these details to contact me about this request. Details in the <a href="/legal/privacy.html#requests" target="_blank" rel="noopener">privacy policy</a>.</label></div>
+        <button type="submit">Send request</button>
         <div class="lf-msg" role="status" aria-live="polite"></div>
       </form>
     </div>
@@ -310,13 +315,13 @@
 <script>
 (function(){var f=document.getElementById('pq-form');if(!f)return;var m=f.querySelector('.lf-msg'),b=f.querySelector('button');
 f.addEventListener('submit',function(e){e.preventDefault();m.className='lf-msg';m.textContent='';
-var d={name:f.name.value.trim(),email:f.email.value.trim(),company:f.company.value.trim(),website:f.website.value,consent:f.consent.checked,source:'post-quantum',page:location.href,consent_text:f.querySelector('.lf-c label').textContent.trim()};
-if(!d.name||!d.company||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){m.className='lf-msg lf-err';m.textContent='Please enter your name, a valid business email and your company.';return}
-if(!d.consent){m.className='lf-msg lf-err';m.textContent='Please tick the box to agree to receive updates.';return}
+var d={name:f.name.value.trim(),email:f.email.value.trim(),company:f.company.value.trim(),stage:f.stage.value,deadline:f.deadline.value,critical:f.critical.value.trim(),website:f.website.value,consent:f.consent.checked,source:'post-quantum',page:location.href,consent_text:f.querySelector('.lf-c label').textContent.trim()};
+if(!d.name||!d.company||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||!d.stage||!d.deadline){m.className='lf-msg lf-err';m.textContent='Please fill in name, business email, company, status and deadline.';return}
+if(!d.consent){m.className='lf-msg lf-err';m.textContent='Please tick the box so we can contact you.';return}
 b.disabled=true;
 fetch('https://n8n.nexgenio.com/webhook/nxg-lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;
-f.reset();m.className='lf-msg lf-ok';m.textContent='Thank you. You are signed up, and we will be in touch.';
-try{if(typeof CookieConsent!=='undefined'&&CookieConsent.acceptedService('ga4','analytics')&&typeof gtag==='function')gtag('event','generate_lead',{offer:'post_quantum_updates',position:'form'})}catch(x){}
+f.reset();m.className='lf-msg lf-ok';m.textContent='Thank you. We will get back to you shortly.';
+try{if(typeof CookieConsent!=='undefined'&&CookieConsent.acceptedService('ga4','analytics')&&typeof gtag==='function')gtag('event','generate_lead',{offer:'post_quantum_project',position:'form'})}catch(x){}
 }).catch(function(){m.className='lf-msg lf-err';m.textContent='Sorry, that did not go through. Please email toby@nexgenio.com.'}).finally(function(){b.disabled=false})});})();
 </script>
 <!-- /LEAD-FORM -->
