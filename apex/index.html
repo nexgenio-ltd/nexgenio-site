@@ -246,7 +246,8 @@
 .v3 .life-cap{display:grid;grid-template-columns:4fr 1.15fr;margin-top:18px;font-size:14px;color:var(--mut)}
 .v3 .life-cap span:last-child{padding-left:24px;color:var(--o);font-weight:700}
 .v3 .partners{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:baseline;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
-.v3 .partners em{font-style:normal;font-size:16px;color:var(--mut)}
+.v3 .partners em{font-style:normal;min-width:230px;font-size:16px;color:var(--mut)}
+.v3 .partners .item{font-size:18px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--t);padding-bottom:2px}
 .v3 .partners a{font-size:18px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--g);padding-bottom:2px}
 /* chevron flow */
 .v3 .flow{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;filter:drop-shadow(0 0 0 transparent)}
@@ -298,6 +299,10 @@
 </div>
 <div class="life-cap"><span>Project work</span><span>Ongoing</span></div>
 <div class="partners">
+<em>Independent of vendors</em>
+<span class="item">Vendor selection, business cases and tender advice</span>
+</div>
+<div class="partners" style="margin-top:0;border-top:0">
 <em>With our partners and associates</em>
 <a href="/pentesting.html">Pentesting and red teaming</a>
 <a href="/soc.html">MSSP / SOC</a>
