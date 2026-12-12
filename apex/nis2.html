@@ -71,7 +71,7 @@
     .view-link{font-size:13px;font-weight:600;color:var(--o);margin-top:16px;display:block}
     a.card:hover .view-link{text-decoration:underline}
 
-    .article-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+    .article-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:24px}
     .article-card{background:#fff;border-radius:8px;border:2px solid var(--t);box-shadow:0 2px 12px rgba(33,86,117,.06);padding:24px;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s;display:flex;flex-direction:column}
     .article-card:hover{box-shadow:0 6px 24px rgba(33,86,117,.14);transform:translateY(-2px)}
     .article-card h3{font-size:17px;font-weight:700;color:var(--t);margin-bottom:8px;line-height:1.3}
@@ -94,7 +94,7 @@
     .nl-box p{font-size:15px;color:#444;line-height:1.8;margin-bottom:14px}
     .nl-box p:last-child{margin-bottom:0}
     .nl-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:26px 0 20px}
-    .nl-fact{border-top:2px solid var(--tl);padding-top:14px}
+    .nl-fact{border-top:2px solid var(--tl);padding-top:14px}@media(max-width:700px){.nl-facts{grid-template-columns:1fr}}
     .nl-fact .k{font-size:22px;font-weight:bold;color:var(--t);line-height:1.2;margin-bottom:4px}
     .nl-fact .v{font-size:13px;color:var(--lg);line-height:1.55}
 
@@ -502,7 +502,7 @@
 </div>
 
 <footer style="background:#EEF3F6;color:#4A5A69;padding:0;border-top:3px solid #215675">
-<div style="max-width:1200px;margin:0 auto;padding:56px 32px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:28px;font-size:14px;line-height:2">
+<div style="max-width:1200px;margin:0 auto;padding:56px 32px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:28px;font-size:14px;line-height:2">
 <div style="display:flex;flex-direction:column">
 <span style="color:#215675;font-weight:700;font-size:16px;line-height:1.4">NexGenio</span>
 <span style="line-height:1.5;margin-top:8px">Operational resilience and security, integrated.</span>
