@@ -533,57 +533,63 @@ Twenty-two articles are waiting on a number. It is worth knowing where yours cam
     title: "Post-quantum cryptography: who owns it, and who carries the risk?",
     slug: "post-quantum-cryptography-who-owns-it",
     publishedDate: "2026-12-13",
-    excerpt: "Regulators and the largest technology companies now agree on the timeline. What most organisations still lack is an owner: one function, a maintained cryptographic register, and a risk assessment that is kept current like any other risk.",
+    excerpt: "Time is running out to prepare. The internet's cryptography still holds, but the window to act is closing: every organisation needs an owner, a crypto policy, a maintained register and a risk assessment that is kept current.",
     metaTitle: "Post-quantum cryptography: who owns it, and who carries the risk?",
     metaDescription: "Post-quantum migration needs one owner: a complete cryptographic register, one way to rank the risk, and a policy that checks every new connection against the target state.",
 
-    body: `## The timeline is set
+    body: `## Time is running out
 
-Within a few weeks, the timeline for post-quantum cryptography moved from advice to expectation.
+The warnings are no longer coming from researchers alone. On 2 December 2026, the NSA urged owners, operators and vendors of US National Security Systems to accelerate their transition to post-quantum cryptography, warning that delays could expose sensitive information. On the same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, with Meta named as a ninth signatory in one published copy, publicly backed the call to move to the NIST post-quantum standards as soon as possible.
 
-On 2 December 2026, the NSA called on owners, operators and vendors of US National Security Systems to speed up their move to post-quantum cryptography, warning that delay could expose sensitive information. On the same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement endorsing the US government guidance, which asks organisations to adopt the NIST post-quantum standards and to accelerate the migration as soon as possible. One published copy names Meta as a ninth signatory.
+The deadlines are written down. NIST deprecates every quantum-vulnerable public-key algorithm after 2030 and disallows them after 2035. The [EU roadmap](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) asks for the transition to start by the end of 2026 and for critical infrastructure to finish by the end of 2030 at the latest.
 
-The dates are set as well. NIST published the final version of IR 8547 on 27 October 2026: every approved quantum-vulnerable public-key algorithm is deprecated after 2030 and disallowed under NIST standards after 2035, whatever its key size. In Europe, the [coordinated implementation roadmap](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) asks Member States to begin the transition by the end of 2026, and critical infrastructure should complete it as soon as possible, at the latest by the end of 2030.
+Four years. For a migration that touches every application, every server, every network device, every connection and every partner.
 
-## Preparation, not alarm
+## Not broken yet. But no time to wait.
 
-Today's encryption remains in place and does its job. The concern is a future capability: [CISA](https://www.cisa.gov/quantum) warns that advances in quantum computing could eventually make it possible to break the public-key cryptography in use today. Nobody can name the year. What organisations can plan for is the lead time. NIST points out that earlier cryptographic transitions took 10 to 20 years, and data recorded today can be decrypted later, once such a machine exists. Preparing now means the migration is complete before the capability arrives, whenever that is.
+Let us be clear: the cryptography that protects the internet today is not broken. Nobody needs to panic. But everybody needs to act.
+
+The lead time is the problem. NIST points out that earlier cryptographic transitions took 10 to 20 years. Data recorded today can be decrypted later, once the capability exists. And the capability is moving faster than most plans assumed. AI and quantum computing are advancing side by side. The NSA advisory itself followed private disclosures from US companies developing advanced AI about discoveries affecting the security of some cryptographic systems currently in use.
+
+That is the threat backdrop every organisation now has to watch. Acting now means: hybrid deployments wherever they are available, a roadmap, a plan, clear responsibility, a risk assessment for every use of cryptography, and continuous monitoring of a field that changes month by month.
 
 ## What post-quantum cryptography covers
 
-Post-quantum cryptography has one specific job: it keeps encryption and digital signatures secure once quantum computers can break today's public-key algorithms. It is not a general defence against AI-driven or automated attacks. Phishing, exploited vulnerabilities and stolen credentials stay what they are, whatever algorithm protects the connection. Those threats are met by the rest of the security architecture: access control, patching, monitoring and response. Post-quantum migration is one building block within that architecture, with its own owner and its own roadmap.
-
-All of this answers the question of when. It does not answer the question every organisation has to answer for itself: who owns the cryptography, and who carries the risk?
+Post-quantum cryptography has one specific job: it keeps encryption and digital signatures secure once quantum computers, helped by advances in AI, can break today's public-key algorithms. It is not a general defence against AI-driven attacks such as phishing or automated exploitation. Those are met by the rest of the security architecture. Post-quantum migration is one building block within it, with its own owner and its own roadmap.
 
 ## Nobody owns the whole
 
 Application teams use cryptography, and so do the server, cloud, network, load balancer, container platform, connectivity and VPN teams, and every partner on the other end of a connection. Each team owns its piece. Nobody owns the whole. And where nobody owns it, nobody carries the risk. As long as responsibility stays spread across these teams, the migration has no driver and does not move.
 
-The authorities point the same way. CISA and the G7 Cybersecurity Working Group recommend a phased, risk-based approach to the migration, and ENISA recommends a risk-based approach in which vendors build in crypto agility and keep adapting their cryptographic methods. A risk-based approach needs someone who owns the risk.
+[CISA](https://www.cisa.gov/quantum) and the G7 Cybersecurity Working Group recommend a phased, risk-based approach, and ENISA recommends a risk-based approach with crypto agility built in. A risk-based approach needs someone who owns the risk.
 
 ## Step one: establish one function, a Cryptography Officer
 
-The first step is a management decision. We recommend establishing post-quantum migration as one dedicated function in the organisation, a Cryptography Officer, comparable to the information security officer or the data protection officer. The Cryptography Officer runs a central hub that connects all teams that use cryptography and the partners behind them. The teams stay responsible for their systems. The Cryptography Officer is responsible for the whole: maintaining the cryptographic register, enforcing the crypto policy, keeping the risk assessment current, and prioritising the migration.
+The first step is a management decision. We recommend establishing post-quantum migration as one dedicated function, a Cryptography Officer, comparable to the information security officer or the data protection officer. The Cryptography Officer runs a central hub that connects all teams that use cryptography and the partners behind them. The teams stay responsible for their systems. The Cryptography Officer owns the whole: the crypto policy, the cryptographic register, the risk assessment and the migration.
 
-## Step two: build the register and the crypto policy
+## Step two: set the crypto policy
 
-Two things come first, side by side. The cryptographic register is the centre of the work, and it is never finished. Each team contributes its part, and the Cryptography Officer keeps it complete and current. Each entry records where cryptography is used, which protocols, algorithms and key lengths it relies on, which assets it protects, which team is responsible, and which business process depends on it. The sources are well known: read-only access to the cloud key and certificate services, network scans that read certificates during the TLS handshake, scans of servers and code for libraries and key stores, and information from suppliers. Every new system, connection and partner is added as it arrives.
+The crypto policy sets the rules from day one. Its crypto concept defines the cryptographic target state: which algorithms and protocols are allowed, which are being phased out and by when, and where hybrid deployments are used as the first step. In an ISO 27001 management system this is the existing policy on the use of cryptography, extended with the roadmap of future cryptographic implementations. Organisations that run no ISO 27001 or other framework need such a policy just as much. Over the coming years it becomes one of the most important documents for steering how the organisation protects its data.
 
-The crypto policy sets the rules. Its crypto concept lays out the cryptographic target state for the organisation: which algorithms and protocols are allowed, which are being phased out, and by when. In an ISO 27001 management system this is the existing policy on the use of cryptography, extended to describe the roadmap of future cryptographic implementations. Organisations that run no ISO 27001 or other framework need such a policy just as much. Over the coming months and years, it becomes one of the most important documents for steering how the organisation protects its data. From the day it is in force, every new connection, product and partner agreement is checked against the target state before it goes live. Procurement follows the same rule: CISA's January 2026 guidance urges agencies and critical-infrastructure operators to buy only post-quantum-capable products in categories where such tools are already widely available.
+From the day it is in force, every new connection, product and partner agreement is checked against the target state before it goes live. Procurement follows the same rule: CISA's January 2026 guidance urges agencies and critical-infrastructure operators to buy only post-quantum-capable products in categories where such tools are already widely available.
 
-## Step three: assess, evaluate and prioritise, and keep it current like any risk
+## Step three: build and maintain the cryptographic register
 
-A register shows the scale, and the scale is usually large. What turns it into a plan is a risk assessment of each entry: the protocols in use, the value of the assets they protect, the exposure of the connection, and how long the protected data must stay confidential. Long-lived data comes first, because, as the NSA puts it, adversaries are already collecting encrypted information to decrypt later. Based on the policy, the urgency and the risk, each entry gets its priority for migration. Most enterprises have no established method for this yet. It belongs in the risk management they already run: each cryptographic risk sits in the risk register, is reviewed on the same cycle as every other risk, and is re-evaluated when the register, the threat picture or the business changes. The Cryptography Officer brings each risk to a decision.
+The register is the centre of the work, and it is never finished. Each team contributes its part, and the Cryptography Officer keeps it complete and current. Each entry records where cryptography is used, which protocols, algorithms and key lengths it relies on, which assets it protects, which team is responsible, and which business process depends on it. The sources are well known: read-only access to the cloud key and certificate services, network scans that read certificates during the TLS handshake, scans of servers and code for libraries and key stores, and information from suppliers. Every new system, connection and partner is added as it arrives.
 
-## Step four: migrate to the target state
+## Step four: assess, prioritise and monitor, like any risk
 
-The migration then follows the priorities, step by step, into the target state defined in the crypto concept. The most exposed systems move first. Each completed migration updates the register, so progress is visible at any time.
+A risk assessment evaluates each register entry: the protocols in use, the value of the assets they protect, the exposure of the connection, and how long the protected data must stay confidential. Based on the policy, the urgency and the risk, each entry gets its priority for migration. Each cryptographic risk sits in the risk register, is reviewed on the same cycle as every other risk, and is re-evaluated whenever the register, the threat picture or the business changes. With AI and quantum developments moving this fast, the threat picture needs close and continuous monitoring.
 
-## Ownership first
+## Step five: migrate to the target state
 
-Post-quantum migration is a multidisciplinary task, and cryptography is scattered across every department of an IT organisation. That is why it needs one central point of contact: one Cryptography Officer, where the register is maintained, the policy enforced, the risk assessments done and the mitigations prioritised.
+The migration follows the priorities, step by step, into the target state defined in the crypto concept, with hybrid deployments as the first move where they are available. The most exposed systems move first. Each completed migration updates the register, so progress is visible at any time.
 
-That is where independent coordination helps. It keeps the register complete across team boundaries and keeps the priorities tied to the business, not to the loudest system owner.
+## Own it now
+
+Post-quantum migration is a multidisciplinary task, and cryptography is scattered across every department of an IT organisation. That is why it needs one central point of contact: one Cryptography Officer, where the policy is enforced, the register maintained, the risk assessments done and the mitigations prioritised.
+
+The cryptography still holds. The time to own it is now.
 
 Read more about our approach to post-quantum migration:
 
