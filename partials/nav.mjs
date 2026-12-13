@@ -175,6 +175,7 @@ export const trainingNavFr = `<!-- NAV -->${navAlignCss}
       <a href="/">Accueil</a>
       <a href="/training/fr/index.html">Catalogue</a>
       <a href="/insights/index.html">Analyses</a>
+      <a href="/about.html">À propos</a>
       <a href="/#contact">Contact</a>
     </nav>
     <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -183,6 +184,7 @@ export const trainingNavFr = `<!-- NAV -->${navAlignCss}
     <a href="/">Accueil</a>
     <a href="/training/fr/index.html">Catalogue</a>
     <a href="/insights/index.html">Analyses</a>
+    <a href="/about.html">À propos</a>
     <a href="/#contact">Contact</a>
   </div>
 </header>
