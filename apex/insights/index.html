@@ -63,19 +63,20 @@
     a.card:hover .view-link{text-decoration:underline}
 
 
-    .posts{list-style:none;border-top:1px solid #e3e8ec}
-    .posts li{border-bottom:1px solid #e3e8ec}
-    .posts a{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 4px;text-decoration:none;color:inherit}
-    .posts a:hover h3{color:var(--o)}
-    .posts time{font-size:13px;color:var(--lg);padding-top:3px}
-    .posts h3{font-size:18px;color:var(--t);line-height:1.35;margin-bottom:6px;transition:color .15s}
-    .posts p{font-size:14px;color:#555;line-height:1.65}
-    .posts p:empty{display:none}
+    .article-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:24px}
+    .article-card{background:#fff;border-radius:8px;border:2px solid var(--t);box-shadow:0 2px 12px rgba(33,86,117,.06);padding:24px;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s;display:flex;flex-direction:column}
+    .article-card:hover{box-shadow:0 6px 24px rgba(33,86,117,.14);transform:translateY(-2px)}
+    .article-card h3{font-size:17px;font-weight:700;color:var(--t);margin-bottom:8px;line-height:1.3}
+    .article-card p{font-size:14px;color:#555;line-height:1.6;margin:0;flex:1}
+    .article-card .card-date{font-size:12px;color:var(--lg);margin-bottom:8px}
+    .article-card .view-link{font-size:13px;font-weight:600;color:var(--o);margin-top:12px;display:block}
+    .article-card:hover .view-link{text-decoration:underline}
+    .card-img{background:#fff;text-align:center;padding:16px;margin:-24px -24px 16px;border-radius:6px 6px 0 0;border-bottom:1px solid var(--tl)}
+    .card-img img{max-height:80px;max-width:200px;height:auto;object-fit:contain}
     .more{display:inline-block;margin-top:28px;font-size:15px;font-weight:600;color:#fff;background:var(--t);padding:12px 24px;border-radius:4px;text-decoration:none}
     .more:hover{background:var(--o)}
     .guides{margin-top:32px;font-size:14px;color:var(--lg)}
     .guides a{color:var(--t);font-weight:600}
-    @media(max-width:620px){.posts a{grid-template-columns:1fr;gap:4px}}
 
     footer{background:#162f40;padding:56px 32px 28px}
     .footer-inner{max-width:1140px;margin:0 auto}
@@ -162,22 +163,52 @@
 </div>
 
 <section>
-  <div class="inn">
+  <div class="inn" style="max-width:1140px">
     <h2 class="st">Latest articles</h2>
-    <ul class="posts" id="posts">
-      <li><a href="/blog/dora-criticality-the-measurement-nobody-defines.html"><time datetime="2026-09-17">17 September 2026</time><div><h3>DORA gates 22 of its 41 articles on criticality. It never says how to measure it.</h3><p></p></div></a></li>
-      <li><a href="/blog/opening-the-netherlands-cyberbeveiligingswet.html"><time datetime="2026-09-16">16 September 2026</time><div><h3>The Cyberbeveiligingswet is live. We are opening the Netherlands.</h3><p></p></div></a></li>
-      <li><a href="/blog/patch-policy-30-days-turbine-says-no.html"><time datetime="2026-09-16">16 September 2026</time><div><h3>Your patch policy says 30 days. The turbine says no.</h3><p></p></div></a></li>
-      <li><a href="/blog/dora-article-16-four-obligations-you-may-not-have.html"><time datetime="2026-09-16">16 September 2026</time><div><h3>Your DORA scope may include four obligations you do not have.</h3><p></p></div></a></li>
-      <li><a href="/blog/board-personally-liable-risk-invisible.html"><time datetime="2026-09-04">4 September 2026</time><div><h3>Your board is now personally liable. Nobody gave them a way to see the risk.</h3><p></p></div></a></li>
-      <li><a href="/blog/certified-audited-passed-no-governance.html"><time datetime="2026-09-03">3 September 2026</time><div><h3>Certified. Audited. Passed. Still no governance.</h3><p></p></div></a></li>
-    </ul>
+    <div class="article-grid" id="posts">
+      <a href="/blog/dora-criticality-the-measurement-nobody-defines.html" class="article-card">
+        <div class="card-date">17 September 2026</div>
+        <h3>DORA gates 22 of its 41 articles on criticality. It never says how to measure it.</h3>
+        <p></p>
+        <span class="view-link">Read article &rarr;</span>
+      </a>
+      <a href="/blog/opening-the-netherlands-cyberbeveiligingswet.html" class="article-card">
+        <div class="card-date">16 September 2026</div>
+        <h3>The Cyberbeveiligingswet is live. We are opening the Netherlands.</h3>
+        <p></p>
+        <span class="view-link">Read article &rarr;</span>
+      </a>
+      <a href="/blog/patch-policy-30-days-turbine-says-no.html" class="article-card">
+        <div class="card-date">16 September 2026</div>
+        <h3>Your patch policy says 30 days. The turbine says no.</h3>
+        <p></p>
+        <span class="view-link">Read article &rarr;</span>
+      </a>
+      <a href="/blog/dora-article-16-four-obligations-you-may-not-have.html" class="article-card">
+        <div class="card-date">16 September 2026</div>
+        <h3>Your DORA scope may include four obligations you do not have.</h3>
+        <p></p>
+        <span class="view-link">Read article &rarr;</span>
+      </a>
+      <a href="/blog/board-personally-liable-risk-invisible.html" class="article-card">
+        <div class="card-date">4 September 2026</div>
+        <h3>Your board is now personally liable. Nobody gave them a way to see the risk.</h3>
+        <p></p>
+        <span class="view-link">Read article &rarr;</span>
+      </a>
+      <a href="/blog/certified-audited-passed-no-governance.html" class="article-card">
+        <div class="card-date">3 September 2026</div>
+        <h3>Certified. Audited. Passed. Still no governance.</h3>
+        <p></p>
+        <span class="view-link">Read article &rarr;</span>
+      </a>
+    </div>
     <a class="more" href="/blog/index.html">All articles</a>
   </div>
 </section>
 
 <section class="alt">
-  <div class="inn">
+  <div class="inn" style="max-width:1140px">
     <h2 class="st">Research</h2>
     <p class="ss">Full mappings of the regulatory requirements to the frameworks you already run, requirement by requirement.</p>
     <div class="gridg">
@@ -203,16 +234,10 @@
 
 <script>
 (function(){
-  fetch('/blog/feed.xml').then(function(r){return r.ok?r.text():Promise.reject()}).then(function(x){
-    var d=new DOMParser().parseFromString(x,'application/xml'),it=d.querySelectorAll('item');if(!it.length)return;
-    var ul=document.getElementById('posts'),h='';
-    function e(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
-    for(var i=0;i<Math.min(6,it.length);i++){
-      var g=function(t){var n=it[i].querySelector(t);return n?n.textContent:''};
-      var dt=new Date(g('pubDate')),link=g('link').replace(/^https?:\/\/[^\/]+/,'');
-      h+='<li><a href="'+e(link)+'"><time datetime="'+dt.toISOString().slice(0,10)+'">'+dt.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})+'</time><div><h3>'+e(g('title'))+'</h3><p>'+e(g('description'))+'</p></div></a></li>';
-    }
-    ul.innerHTML=h;
+  fetch('/blog/index.html').then(function(r){return r.ok?r.text():Promise.reject()}).then(function(x){
+    var d=new DOMParser().parseFromString(x,'text/html'),c=d.querySelectorAll('.article-card');if(!c.length)return;
+    var g=document.getElementById('posts');g.innerHTML='';
+    for(var i=0;i<Math.min(6,c.length);i++)g.appendChild(document.importNode(c[i],true));
   }).catch(function(){});
 })();
 </script>
