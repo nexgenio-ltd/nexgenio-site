@@ -533,7 +533,7 @@ Twenty-two articles are waiting on a number. It is worth knowing where yours cam
     title: "Post-quantum cryptography: who owns it, and who carries the risk?",
     slug: "post-quantum-cryptography-who-owns-it",
     publishedDate: "2026-12-13",
-    excerpt: "Time is running out to prepare. The internet's cryptography still holds, but the window to act is closing: every organisation needs an owner, a crypto policy, a maintained register and a risk assessment that is kept current.",
+    excerpt: "Time is running out to prepare. A first weakness in elliptic curve cryptography has been reported and the window to act is closing: every organisation needs an owner, a crypto policy, a maintained register and a risk assessment that is kept current.",
     metaTitle: "Post-quantum cryptography: who owns it, and who carries the risk?",
     metaDescription: "Post-quantum migration needs one owner: a complete cryptographic register, one way to rank the risk, and a policy that checks every new connection against the target state.",
 
@@ -545,9 +545,11 @@ The deadlines are written down. NIST deprecates every quantum-vulnerable public-
 
 Four years. For a migration that touches every application, every server, every network device, every connection and every partner.
 
-## Not broken yet. But no time to wait.
+## The first weakness is on the table
 
-Let us be clear: the cryptography that protects the internet today is not broken. Nobody needs to panic. But everybody needs to act.
+In December 2026, The New York Times reported that AI models from Anthropic and OpenAI found a serious mathematical weakness in elliptic curve cryptography, one of the methods that protects web connections, signatures and software updates today. How severe it is has not been made public. The reactions are clear: Google Chrome will stop trusting certificate authorities that use the P-256 elliptic curve from 15 March 2027, and the NSA calls for an accelerated transition.
+
+Nobody needs to panic. But everybody needs to act.
 
 The lead time is the problem. NIST points out that earlier cryptographic transitions took 10 to 20 years. Data recorded today can be decrypted later, once the capability exists. And the capability is moving faster than most plans assumed. AI and quantum computing are advancing side by side. The NSA advisory itself followed private disclosures from US companies developing advanced AI about discoveries affecting the security of some cryptographic systems currently in use.
 
@@ -589,7 +591,7 @@ The migration follows the priorities, step by step, into the target state define
 
 Post-quantum migration is a multidisciplinary task, and cryptography is scattered across every department of an IT organisation. That is why it needs one central point of contact: one Cryptography Officer, where the policy is enforced, the register maintained, the risk assessments done and the mitigations prioritised.
 
-The cryptography still holds. The time to own it is now.
+The replacement standards are ready. The time to own it is now.
 
 Read more about our approach to post-quantum migration:
 
