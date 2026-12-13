@@ -164,7 +164,7 @@
 
 <section>
   <div class="inn" style="max-width:1140px">
-    <h2 class="st">Latest articles</h2>
+    <h2 class="st">Articles</h2>
     <div class="article-grid" id="posts">
       <a href="/blog/dora-criticality-the-measurement-nobody-defines.html" class="article-card">
         <div class="card-date">17 September 2026</div>
@@ -203,7 +203,6 @@
         <span class="view-link">Read article &rarr;</span>
       </a>
     </div>
-    <a class="more" href="/blog/index.html">All articles</a>
   </div>
 </section>
 
@@ -211,22 +210,19 @@
   <div class="inn" style="max-width:1140px">
     <h2 class="st">Research</h2>
     <p class="ss">Full mappings of the regulatory requirements to the frameworks you already run, requirement by requirement.</p>
-    <div class="gridg">
-
-      <a class="card" href="/dora-mapping.html">
-        <span class="chip">DORA RTS (EU) 2024/1774</span>
+    <div class="article-grid">
+      <a href="/dora-mapping.html" class="article-card">
+        <div class="card-date">DORA RTS (EU) 2024/1774</div>
         <h3>DORA to ISO 27001 mapping</h3>
         <p>All 41 articles of the RTS mapped to ISO 27001, ISO 22301 and PCI DSS v4.0.1, with the full and simplified regimes side by side.</p>
         <span class="view-link">Open the mapping &rarr;</span>
       </a>
-
-      <a class="card c" href="/nis2-iso-27001-mapping.html">
-        <span class="chip c">Implementing Regulation (EU) 2024/2690</span>
+      <a href="/nis2-iso-27001-mapping.html" class="article-card">
+        <div class="card-date">Implementing Regulation (EU) 2024/2690</div>
         <h3>NIS2 to ISO 27001 mapping</h3>
         <p>All 49 requirements mapped to ISO 27001, NIST CSF 2.0 and nine more frameworks. Searchable.</p>
         <span class="view-link">Open the mapping &rarr;</span>
       </a>
-
     </div>
     <p class="guides">Guides by regulation: <a href="/insights/dora.html">DORA</a> &middot; <a href="/nis2.html">NIS2</a></p>
   </div>
@@ -237,7 +233,7 @@
   fetch('/blog/index.html').then(function(r){return r.ok?r.text():Promise.reject()}).then(function(x){
     var d=new DOMParser().parseFromString(x,'text/html'),c=d.querySelectorAll('.article-card');if(!c.length)return;
     var g=document.getElementById('posts');g.innerHTML='';
-    for(var i=0;i<Math.min(6,c.length);i++)g.appendChild(document.importNode(c[i],true));
+    for(var i=0;i<c.length;i++)g.appendChild(document.importNode(c[i],true));
   }).catch(function(){});
 })();
 </script>
