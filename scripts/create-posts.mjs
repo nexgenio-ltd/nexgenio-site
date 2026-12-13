@@ -596,6 +596,346 @@ The replacement standards are ready. The time to own it is now.
 Read more about our approach to post-quantum migration:
 
 [Post-quantum cryptography migration](/post-quantum.html)`
+  },
+  {
+    title: "The supplier you choose today is the risk you report tomorrow",
+    slug: "third-party-selection-is-third-party-risk",
+    publishedDate: "2026-12-13",
+    excerpt: "Most third-party risk is decided at the moment of selection. A vendor-neutral method that starts from the business process, checks the obligations before signing and builds audit and exit rights into the contract keeps the register of information simple to maintain.",
+    metaTitle: "Third-party selection and risk: decide the risk before you sign",
+    metaDescription: "How to select ICT suppliers so the DORA register of information, NIS2 supply chain measures and your ISO/IEC 27001 controls hold from day one: requirements, due diligence, tenders, contracts and exit plans.",
+
+    body: `A financial firm needs a new cloud platform for its customer portal. Three providers make the shortlist. The choice is made on price, features and a good demonstration. The contract is signed in six weeks.
+
+A year later the register of information asks its questions. Which functions does the service support? Is one of them critical or important? Who are the subcontractors behind the provider? Can the firm leave within a reasonable time, and where does the data go when it does? The answers exist somewhere, spread across the procurement file, the architecture team and the provider's own documents. Pulling them together takes a month.
+
+The questions were the same a year earlier. Asked during selection, they would have shaped the choice.
+
+## Selection decides most of the risk
+
+Once a contract is signed, the room to move is small. Audit rights, data location, subcontracting rules, exit support and notice periods are all fixed in the agreement. Monitoring can report on the risk. It rarely changes it.
+
+That is why third-party risk management works best when it starts before the first call with a vendor. The risk team sits at the table when the requirements are written, and the selection criteria include the questions the regulator and the auditor will ask later.
+
+## What the obligations ask for
+
+For financial entities, DORA sets the frame in Chapter V. Article 28 holds the general principles: the financial entity stays fully responsible for compliance when it uses an ICT third-party service provider, and it needs a strategy for ICT third-party risk. Article 28(3) requires a register of information covering every contractual arrangement on the use of ICT services. Article 28(8) asks for exit strategies for services that support critical or important functions, documented and tested.
+
+Article 29 adds the preliminary assessment of concentration risk before a contract for a critical or important function is signed: how easily the provider could be replaced, and how much the firm already depends on the same or closely connected providers. Article 30 lists the key contractual provisions, with a baseline for every ICT contract and a stronger set for services that support critical or important functions, including audit and access rights and exit support.
+
+For essential and important entities under NIS2, Article 21(2)(d) lists supply chain security among the minimum cybersecurity risk-management measures, covering the security aspects of the relationship with direct suppliers and service providers. Article 20 makes the management body responsible for approving and overseeing those measures.
+
+The two texts use different words. They ask for the same thing: know your suppliers, decide on evidence, put the rules in the contract, and keep a way out.
+
+## Start from the business process
+
+A vendor-neutral selection starts with the business process the service will support, never with the product.
+
+1. **Name the process and its owner.** The customer portal, the payment run, the claims workflow.
+2. **Set the requirements from the process.** Availability, recovery time, data sensitivity, transaction volume, regulatory classification. If the process supports a critical or important function, the requirements say so from the first page.
+3. **Translate them into weighted criteria.** Functional fit, security and resilience, contractual terms, cost over the full lifetime, and exit feasibility each get a weight before the first vendor is invited.
+4. **Write the business case.** It compares the options on the same criteria and shows the cost of leaving as well as the cost of arriving.
+
+Weighting the criteria before the vendors present keeps the decision honest. The strongest demonstration still wins on features, and features become one line among several.
+
+## Due diligence that holds up
+
+Due diligence collects evidence, and evidence beats assurances. A good package for an ICT provider contains:
+
+- Current certifications with their scope, for example ISO/IEC 27001 and ISO 22301, checked against the services you will actually use
+- Recent independent assurance reports and the provider's own summary of findings
+- The list of material subcontractors and where they process data
+- Business continuity and incident response arrangements, with the results of the last tests
+- Financial stability indicators for providers that would be hard to replace
+
+Each answer is scored against the weighted criteria. Gaps become either a contract clause, a compensating control on your side or a reason to choose differently. All three are legitimate outcomes. The one to avoid is the gap nobody wrote down.
+
+## Tenders: qualify bidders on your own risks
+
+Public bodies and many regulated firms select through formal tenders. The tender documents are the strongest lever the buyer has, because they set the rules before anyone bids.
+
+Qualification criteria drawn from your own risk assessment and obligations work far better than generic security checklists. A tender for a service that supports a critical function asks for evidence of tested exit support, named subcontractors and audit rights, and scores the answers. Bidders who can deliver them rise to the top, and the contract that follows already contains what the register of information will need.
+
+Independence matters here. When the firm that writes the tender also sells the solution, the criteria drift toward its own product. Keeping advice and implementation in separate hands protects both the buyer and the fairness of the procedure.
+
+## The contract is the control
+
+The contract turns the selection decision into enforceable rules. For services that support critical or important functions, the clauses that matter most in practice are:
+
+- A clear description of the service, its locations and its service levels
+- Notification duties for incidents and for changes to subcontractors
+- Audit, access and inspection rights for you, your auditors and the supervisor
+- Participation in your resilience testing where the service is in scope
+- Exit support, data return and a transition period long enough to move
+
+Writing these into the template contract once saves negotiating them from scratch for every supplier.
+
+## After signing: monitor, test the exit, watch concentration
+
+Monitoring follows the same criteria the selection used. Service levels, incidents, audit results and subcontractor changes feed a periodic review, and the risk rating is updated when they change.
+
+Exit plans earn their value only when tested. A desk-based walk-through once a year shows whether the alternative provider, the data export and the transition steps still work.
+
+Concentration risk grows quietly. Three separate contracts can depend on the same hyperscaler underneath. Mapping the dependency chain, not just the direct suppliers, keeps that visible.
+
+## Where it lives: one management system
+
+Supplier risk belongs in the management system you already run. In an ISO/IEC 27001 management system, the supplier relationship controls, the risk assessment and the asset inventory already provide the structure. The register of information becomes a view on that data rather than a separate spreadsheet.
+
+Linking each supplier to the business processes and the enterprise architecture closes the loop. When a process changes, the supplier risk changes with it, and the register stays current without a separate project.
+
+Earlier posts show why this matters: [criticality decides which DORA rules apply](/blog/dora-criticality-the-measurement-nobody-defines.html), and [obligations tracked outside the management system end up in one person's spreadsheet](/blog/five-regulations-one-spreadsheet.html).
+
+## Choose with the end in mind
+
+Every supplier decision is a risk decision with a long tail. Starting from the business process, weighting the criteria before the vendors arrive, checking the evidence and writing audit and exit rights into the contract turns the register of information into a by-product of good selection.
+
+Read more about our independent approach to [third-party selection and risk](/third-party.html) and the [DORA register of information](/dora-register-of-information.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
+  },
+  {
+    title: "Business continuity that works on the worst day",
+    slug: "iso-22301-business-continuity-that-works",
+    publishedDate: "2026-12-13",
+    excerpt: "A continuity plan proves its worth only when the people who need it can run it under pressure. ISO 22301 turns the plan into a management system: impact analysis, strategies, exercises and improvement, built around the business processes that matter most.",
+    metaTitle: "ISO 22301 business continuity: a management system that works on the worst day",
+    metaDescription: "How an ISO 22301 business continuity management system sets recovery targets from each business process, exercises the plans and meets DORA and NIS2 continuity obligations within one integrated system.",
+
+    body: `A payment service goes down on a Friday evening. The continuity plan exists. It is forty pages long, approved last year, and stored on the same platform that just failed.
+
+The duty manager calls the plan owner, who is travelling. The recovery team assembles on a video call and starts reading the plan for the first time. The steps are sound. The contact list is out of date, two of the named roles no longer exist, and the recovery order assumes a system that was replaced in the spring.
+
+The service is back after nine hours. The plan said four.
+
+## Continuity as a management system
+
+A plan document describes what should happen. ISO 22301 adds what makes it happen: a management system that keeps the plan current, tested and owned.
+
+The standard follows the same structure as ISO/IEC 27001. Leadership sets the policy and assigns roles. The organisation analyses its business, chooses strategies, writes plans, exercises them, measures the results and improves. Internal audits and management reviews close the cycle. The plan stops being a document and becomes a routine.
+
+## Business impact analysis: targets set by the process
+
+Everything starts with the business impact analysis. For each business process it answers three questions:
+
+1. **How long can the process be down** before the impact becomes unacceptable? That sets the recovery time objective.
+2. **How much data can be lost** without serious harm? That sets the recovery point objective.
+3. **What does the process need** to run? People, sites, applications, data, suppliers and the other processes it depends on.
+
+The targets come from the business, owned by the process owner, and the technology follows. When IT sets recovery targets on its own, they tend to match what the infrastructure can do today. When the process owner sets them, they show what the business needs, and the gap becomes a visible investment decision.
+
+## Strategies and plans for people, sites, technology and suppliers
+
+With targets in place, the organisation chooses how to meet them. Typical strategy options cover four areas:
+
+- **People:** deputies for key roles, cross-training, and arrangements for working from anywhere
+- **Sites:** alternative locations or the ability to run without a physical office
+- **Technology:** redundancy, backups held separately from production, and recovery environments sized for the critical processes
+- **Suppliers:** continuity commitments in contracts, tested alternatives for services that are hard to replace
+
+The plans that follow are short and practical. A good recovery plan fits the decision the team has to make in the first hour: who leads, who is called, which process comes back first, and where the team meets when the usual tools are gone. Detailed technical runbooks sit underneath, linked from the plan.
+
+## Exercising: from tabletop to full failover
+
+Exercises turn plans into capability. ISO 22301 asks for an exercise programme, and a sensible programme builds up step by step:
+
+1. **Walk-through:** the team reads the plan together and checks names, numbers and assumptions.
+2. **Tabletop:** a facilitator plays a scenario and the team talks through its decisions in real time.
+3. **Technical recovery test:** a system is restored from backup in a separate environment and the time is measured.
+4. **Full failover:** a critical service moves to its recovery setup and runs there.
+
+Each exercise ends with lessons learned, owners and dates. The value lies in that list. A plan that passed every exercise without a single finding was probably exercised too gently.
+
+## What the obligations ask for
+
+For financial entities, DORA Article 11 requires an ICT business continuity policy as part of the overall business continuity policy, supported by ICT business continuity plans and ICT response and recovery plans. The plans are based on a business impact analysis and are tested at least yearly, as well as after substantive changes to ICT systems that support critical or important functions. Firms other than microenterprises also need a crisis management function. Articles 24 to 26 add the wider digital operational resilience testing programme.
+
+For essential and important entities under NIS2, Article 21(2)(c) lists business continuity, such as backup management and disaster recovery, and crisis management among the minimum cybersecurity risk-management measures.
+
+These are obligations. ISO 22301 is the management system that holds them: the impact analysis, the plans, the tests and the reviews it requires produce exactly the evidence the obligations ask for, in one place.
+
+## One system, shared with ISO/IEC 27001
+
+Most organisations that implement ISO 22301 already run ISO/IEC 27001. The two standards share their structure, and they work best as one integrated management system:
+
+- One risk method covering security and disruption risks
+- One asset and process inventory feeding both the risk assessment and the business impact analysis
+- One document set with shared policies and clearly marked continuity sections
+- One internal audit programme and one management review
+
+The overlap is large. Information security continuity controls in ISO/IEC 27001 point straight at the continuity arrangements, and the business impact analysis gives the security risk assessment its sense of priority. Running them together saves effort and gives management one view of resilience.
+
+As earlier posts showed, a system that is [built correctly still needs evidence that it runs](/blog/system-built-correctly-evidence-missing.html), and [maintenance is where the cost sits](/blog/dora-maintaining-costs-more-than-building.html). Continuity is the clearest example of both.
+
+## Ready on the worst day
+
+Continuity is judged on one day only: the day something fails. An ISO 22301 management system prepares for that day every other day of the year, with targets set by the business, plans the team knows and exercises that find the gaps first.
+
+Read more about [ISO 22301 business continuity management](/iso-22301.html), build the skills in-house with the [ISO 22301 Lead Implementer](/training/iso-22301-lead-implementer.html) course, or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
+  },
+  {
+    title: "Your teams already use AI. Here is how to govern it.",
+    slug: "iso-42001-eu-ai-act-govern-ai",
+    publishedDate: "2026-12-13",
+    excerpt: "AI arrives through every department long before a policy does. An inventory, a clear reading of the EU AI Act obligations and an ISO/IEC 42001 management system to hold them turn scattered tools into governed systems.",
+    metaTitle: "ISO/IEC 42001 and the EU AI Act: how to govern the AI you already use",
+    metaDescription: "A practical route from AI inventory to an ISO/IEC 42001 AI management system that holds the EU AI Act obligations, with the current timeline after the Digital Omnibus and how it builds on ISO/IEC 27001.",
+
+    body: `A mid-sized insurer decides to write its first AI policy. Before writing, it asks every department one question: which AI tools do you use?
+
+The answers come back with forty entries. Writing assistants, meeting transcription, code completion, a chatbot on the website, document classification in claims, and three tools that help score customers for pricing and fraud. Some were bought centrally. Most came in through a credit card, a browser extension or a feature switched on in software the firm already used.
+
+Nobody did anything wrong. AI simply arrived faster than governance.
+
+## Start with the inventory
+
+Governance starts with knowing what exists. A useful AI inventory records for each system:
+
+- What it does and which business process it supports
+- Who owns it on the business side and who runs it technically
+- What data goes in, especially personal and confidential data
+- What it decides or influences, and who is affected by the outcome
+- Whether the organisation built it, bought it or uses it as a service
+
+The inventory is never finished. New features appear in existing software every month, so the inventory needs an intake route: a short form, a procurement check and a clear owner who keeps it current.
+
+## What the EU AI Act asks for
+
+The EU AI Act, Regulation (EU) 2024/1689, sorts AI systems by risk. A small set of practices is prohibited outright. High-risk systems, such as those used in recruitment, credit scoring, education or access to essential services, carry the heaviest duties. Systems that interact with people or generate content carry transparency duties. Everything else is largely left to voluntary codes.
+
+The duties depend on your role. **Providers** develop a system or place it on the market under their own name. **Deployers** use a system under their own authority. Most organisations are deployers for most of their AI, and the deployer duties for high-risk systems are concrete: use the system according to its instructions, assign human oversight to competent people, monitor its operation, keep logs, and inform affected people where required.
+
+The timeline changed in 2026. The prohibitions have applied since 2 February 2025 and the rules for general-purpose AI models since 2 August 2025. The transparency obligations in Article 50 have applied since 2 August 2026. The Digital Omnibus on AI, Regulation (EU) 2026/1744, entered into force on 27 July 2026 and moved the high-risk obligations: stand-alone high-risk systems listed in Annex III now apply from 2 December 2027, and AI embedded in regulated products under Annex I from 2 August 2028.
+
+The extra time is useful. A management system needs a year to settle, and the organisations that start now will be operating one by the time the high-risk duties apply.
+
+## What ISO/IEC 42001 provides
+
+ISO/IEC 42001 is the international standard for an AI management system. Like ISO/IEC 27001, it follows the common management system structure, so its logic feels familiar:
+
+1. **Context and scope:** which AI systems and which roles, provider or deployer, the system covers
+2. **Leadership and policy:** an AI policy approved by top management, with clear roles and responsibilities
+3. **Risk and impact:** an AI risk assessment, plus an AI system impact assessment that looks at consequences for individuals, groups and society
+4. **Controls:** a set of controls in Annex A covering data, the AI system lifecycle, transparency, use and third-party relationships
+5. **Operation, evaluation and improvement:** monitoring, internal audit, management review and corrective action
+
+The impact assessment is the part most organisations have never done before. It asks a different question from the security risk assessment: who could be harmed by what the system decides, and how would we know?
+
+## Holding the obligations in the management system
+
+The EU AI Act is an obligation. ISO/IEC 42001 is the management system that holds it and turns it into daily practice. The practical step is a mapping: each obligation that applies to your role is linked to the clause, control or process in the management system that fulfils it.
+
+For a deployer of a high-risk system, the mapping might connect human oversight to defined roles and competence records, monitoring to the operational controls and logs, and information duties to the transparency procedure. Where the management system has no matching process yet, the mapping shows the gap and the owner who closes it.
+
+This is the same approach that works for NIS2 and DORA. Obligations change; the management system that holds them stays stable. When the Digital Omnibus moved the dates, organisations with a mapping only had to change a column of dates.
+
+## Building on ISO/IEC 27001
+
+Organisations that already run ISO/IEC 27001 have most of the foundation in place. The two systems share:
+
+- The management system structure, so policies, audits and reviews can be combined
+- The risk method, extended with AI-specific risk criteria
+- Asset and supplier management, which the AI inventory and AI supplier controls build on
+- Document control, competence records and incident management
+
+An integrated system avoids running two parallel programmes. The AI management system becomes a set of additional controls and processes inside the one management system the organisation already knows.
+
+Earlier posts explain why integration matters: each new regulation otherwise brings [another redesign of the same system](/blog/third-redesign-translation-gap.html), and [the board carries the accountability](/blog/board-personally-liable-risk-invisible.html) whether or not it can see the risk.
+
+## People: competence and the implementer role
+
+A management system needs someone who knows how to build and run it. The ISO/IEC 42001 Lead Implementer role combines three skills: understanding the standard, understanding the AI systems in use, and understanding the obligations that apply. Many organisations develop that role from within their security or compliance team, because the management system skills transfer directly.
+
+## Govern what you already have
+
+AI governance starts with what is already running. An inventory shows the systems, a clear reading of the EU AI Act shows the duties for each role, and an ISO/IEC 42001 management system holds them in one place. The deferred high-risk deadline gives a year to get there calmly.
+
+Read more about the [EU AI Act](/eu-ai-act.html) and [ISO/IEC 42001](/iso-42001.html), build the skills with the [ISO/IEC 42001 Lead Implementer](/training/iso-42001-lead-implementer.html) course, or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
+  },
+  {
+    title: "Security leadership on demand: when a virtual CISO is the right call",
+    slug: "virtual-ciso-security-leadership-on-demand",
+    publishedDate: "2026-12-13",
+    excerpt: "Many organisations need accountable security leadership before they can justify a full-time CISO. A virtual CISO owns the strategy, the risk, the management system and the board reporting, on a cadence sized to the organisation.",
+    metaTitle: "Virtual CISO: security leadership on demand for regulated organisations",
+    metaDescription: "What a virtual CISO owns, when the model fits, how it runs week to week, how it meets NIS2 and DORA management obligations, and how it keeps an ISO/IEC 27001 management system alive between audits.",
+
+    body: `A company with 120 employees learns that it falls within the scope of NIS2. The board wants a named person accountable for cybersecurity, a risk picture it can understand and a plan it can approve.
+
+The IT manager runs infrastructure and support and has no time for governance. A full-time CISO would take months to hire, and the salary is hard to justify for the size of the firm. The board needs leadership now, at a scale that fits.
+
+That is the gap a virtual CISO fills.
+
+## What a virtual CISO owns
+
+A virtual CISO is an experienced security leader who works for the organisation part-time or on a defined cadence, usually through an advisory firm. The role carries real ownership:
+
+- **Strategy:** a security strategy derived from the business strategy, with priorities and a budget the board approves
+- **Risk:** the risk assessment, the risk register and the treatment decisions, with clear risk owners in the business
+- **The management system:** policies, controls, internal audits and management reviews, kept current
+- **Board reporting:** a regular report the board can read, with the few numbers that show whether risk is going up or down
+- **Incidents and crises:** a defined role in incident response and in the crisis team
+
+The virtual CISO leads and decides within an agreed mandate. Operational work stays with the IT team and the service providers, and the virtual CISO steers it.
+
+## Signs the model fits
+
+The virtual model works best when several of these are true:
+
+1. The organisation has roughly 50 to 500 employees, or a small security function inside a larger group.
+2. A regulation or a customer demand has created a need for accountable security leadership.
+3. The security programme needs structure more than daily hands-on effort.
+4. The board wants experience across many organisations and audits.
+5. The firm plans to build its own security function and wants it set up well first.
+
+For large organisations with complex security operations, a full-time CISO remains the natural choice, and a virtual CISO can still help during a vacancy or a transformation.
+
+## How it runs
+
+A good engagement has a rhythm everyone can plan around:
+
+- **Weekly:** a short check with the IT lead on open risks, incidents and actions
+- **Monthly:** a security steering meeting with the management sponsor and the process owners
+- **Quarterly:** a board report and a review of the risk register and the roadmap
+- **Yearly:** internal audit, management review and the strategy update
+
+Between the fixed points, the virtual CISO is reachable for decisions and escalations, with an agreed response time for incidents. Decisions are recorded, so the organisation keeps its own memory of why things were decided.
+
+The best engagements also plan their own handover. Over time the virtual CISO develops an internal security officer, documents the routines and reduces the cadence as the internal team grows.
+
+## What the obligations ask for
+
+For essential and important entities under NIS2, Article 20 requires the management body to approve the cybersecurity risk-management measures, to oversee their implementation, and to follow training. The members of the management body can be held liable for infringements. A virtual CISO gives the board what it needs to carry that responsibility: clear proposals to approve, regular reports to oversee, and training that fits.
+
+For financial entities, DORA places the ultimate responsibility for ICT risk with the management body and requires a control function for ICT risk with appropriate independence. In smaller entities, a virtual CISO can support that function or hold it within the limits the supervisor accepts, while the management body keeps its accountability.
+
+## Keeping the management system alive between audits
+
+Certification is a starting point. The real test comes in the months between audits, when daily business pulls attention away. An ISO/IEC 27001 management system stays alive when someone owns its routines:
+
+- Risk reviews on a fixed cycle and whenever the business changes
+- Control owners who know their controls and produce evidence as they work
+- Internal audits that look for weaknesses before the certification body does
+- A management review that leads to decisions and budget
+
+A virtual CISO owns those routines. The result shows in the surveillance audit: findings shrink, and the system improves year on year.
+
+Earlier posts describe what happens without that ownership: a system can be [certified, audited and passed with no governance behind it](/blog/certified-audited-passed-no-governance.html), and [a €300,000 project can end on a shelf](/blog/300k-shelf-what-was-missing.html).
+
+## Choosing a virtual CISO
+
+The choice deserves the same care as a senior hire. Useful questions include:
+
+- Which management systems and regulations has the candidate implemented, and in which industries?
+- How will the board report look? Ask for an anonymised example.
+- How does the candidate stay independent from technology vendors and implementation partners?
+- What is the plan for building internal capability and for the eventual handover?
+
+Independence deserves special attention. A virtual CISO who also sells products or implementation services faces a conflict every time a solution is chosen. Keeping security leadership separate from implementation lets the organisation buy what it needs, from whom it chooses.
+
+## Leadership sized to the organisation
+
+Regulated organisations need accountable security leadership from day one. A virtual CISO provides it at the scale the organisation needs today, builds the management system that carries it, and prepares the ground for the internal team that follows.
+
+Read more about our [virtual CISO and ISMS ownership services](/vciso.html) and [ISO/IEC 27001](/iso-27001.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
   }
 ];
 
