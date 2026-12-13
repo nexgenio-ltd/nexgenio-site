@@ -537,7 +537,9 @@ Twenty-two articles are waiting on a number. It is worth knowing where yours cam
     metaTitle: "Post-quantum cryptography: who owns it, and who carries the risk?",
     metaDescription: "Post-quantum migration needs one owner: a complete cryptographic register, one way to rank the risk, and a policy that checks every new connection against the target state.",
 
-    body: `Within a few weeks, the timeline for post-quantum cryptography moved from advice to expectation.
+    body: `## The timeline is set
+
+Within a few weeks, the timeline for post-quantum cryptography moved from advice to expectation.
 
 On 2 December 2026, the NSA called on owners, operators and vendors of US National Security Systems to speed up their move to post-quantum cryptography, warning that delay could expose sensitive information. On the same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement endorsing the US government guidance, which asks organisations to adopt the NIST post-quantum standards and to accelerate the migration as soon as possible. One published copy names Meta as a ninth signatory.
 
