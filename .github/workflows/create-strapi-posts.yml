@@ -2,6 +2,11 @@ name: Create Strapi Blog Posts (one-time)
 
 on:
   workflow_dispatch:
+    inputs:
+      update_slug:
+        description: 'Slug of an existing post to update from create-posts.mjs (optional)'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -21,6 +26,7 @@ jobs:
         env:
           STRAPI_URL: https://nexgenio.com/cms
           STRAPI_WRITE_TOKEN: ${{ secrets.STRAPI_WRITE_TOKEN || secrets.STRAPI_READ_TOKEN }}
+          UPDATE_SLUG: ${{ inputs.update_slug }}
         run: node scripts/create-posts.mjs
 
       - name: Trigger blog build and deploy

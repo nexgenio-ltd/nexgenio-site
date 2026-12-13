@@ -533,13 +533,31 @@ Twenty-two articles are waiting on a number. It is worth knowing where yours cam
     title: "Post-quantum cryptography: who owns it, and who carries the risk?",
     slug: "post-quantum-cryptography-who-owns-it",
     publishedDate: "2026-12-13",
-    excerpt: "Cryptography is used by every team and owned by none. Post-quantum migration starts with one owner, one register, one risk method and one roadmap.",
+    excerpt: "Regulators and the largest technology companies now agree on the timeline. What most organisations still lack is an owner: one register, one risk method and one roadmap across every team that uses cryptography.",
     metaTitle: "Post-quantum cryptography: who owns it, and who carries the risk?",
     metaDescription: "Post-quantum migration needs one owner: a complete cryptographic register, one way to rank the risk, and a policy that checks every new connection against the target state.",
 
-    body: `The timeline is set. Under the EU roadmap for the transition to post-quantum cryptography, Member States should start the move by the end of 2026, and critical infrastructure should complete it as soon as possible, at the latest by the end of 2030.
+    body: `Within a few weeks, the timeline for post-quantum cryptography moved from advice to expectation.
 
-The first question is not which algorithm to choose. It is who owns the cryptography. Application teams use it, server teams use it, network, connectivity and VPN teams use it, and so does every partner on the other end of a connection. Each team owns its piece. Nobody owns the whole. And where nobody owns it, nobody carries the risk.
+On 2 December 2026, the NSA called on owners, operators and vendors of US National Security Systems to speed up their move to post-quantum cryptography, warning that delay could expose sensitive information. On the same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement endorsing the US government guidance, which asks organisations to adopt the NIST post-quantum standards and to accelerate the migration as soon as possible. One published copy names Meta as a ninth signatory.
+
+The dates are set as well. NIST published the final version of IR 8547 on 27 October 2026: every approved quantum-vulnerable public-key algorithm is deprecated after 2030 and disallowed under NIST standards after 2035, whatever its key size. In Europe, the [coordinated implementation roadmap](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) asks Member States to begin the transition by the end of 2026, and critical infrastructure should complete it as soon as possible, at the latest by the end of 2030.
+
+## Preparation, not alarm
+
+Today's encryption remains in place and does its job. The concern is a future capability: [CISA](https://www.cisa.gov/quantum) warns that advances in quantum computing could eventually make it possible to break the public-key cryptography in use today. Nobody can name the year. What organisations can plan for is the lead time. NIST points out that earlier cryptographic transitions took 10 to 20 years, and data recorded today can be decrypted later, once such a machine exists. Preparing now means the migration is complete before the capability arrives, whenever that is.
+
+## What post-quantum cryptography covers
+
+Post-quantum cryptography has one specific job: it keeps encryption and digital signatures secure once quantum computers can break today's public-key algorithms. It is not a general defence against AI-driven or automated attacks. Phishing, exploited vulnerabilities and stolen credentials stay what they are, whatever algorithm protects the connection. Those threats are met by the rest of the security architecture: access control, patching, monitoring and response. Post-quantum migration is one building block within that architecture, with its own owner and its own roadmap.
+
+All of this answers the question of when. It does not answer the question every organisation has to answer for itself: who owns the cryptography, and who carries the risk?
+
+## Nobody owns the whole
+
+Application teams use cryptography, server teams use it, network, connectivity and VPN teams use it, and so does every partner on the other end of a connection. Each team owns its piece. Nobody owns the whole. And where nobody owns it, nobody carries the risk.
+
+The authorities point the same way. CISA and the G7 Cybersecurity Working Group recommend a phased, risk-based approach to the migration, and ENISA recommends a risk-based approach in which vendors build in crypto agility and keep adapting their cryptographic methods. A risk-based approach needs someone who owns the risk.
 
 ## Step one: the owner builds a complete register
 
@@ -547,11 +565,11 @@ A useful register brings every use of cryptography into one place. Each entry re
 
 ## Step two: the owner sets one way to rank the risk
 
-A register shows the scale, and the scale is usually large. What turns it into a plan is a risk evaluation that ranks each entry by how long the protected data must stay confidential, how exposed the connection is, and how critical the supported process is. Data that must stay secret for ten years or more comes first, because it can be recorded today and decrypted later. Most enterprises have no established method for this ranking yet. It belongs in the risk management they already run, with a named owner who accepts or treats each risk.
+A register shows the scale, and the scale is usually large. What turns it into a plan is a risk evaluation that ranks each entry by how long the protected data must stay confidential, how exposed the connection is, and how critical the supported process is. Long-lived data comes first, because, as the NSA puts it, adversaries are already collecting encrypted information to decrypt later. Most enterprises have no established method for this ranking yet. It belongs in the risk management they already run, with a named owner who accepts or treats each risk.
 
-## Step three: the owner moves policy and roadmap to the target state
+## Step three: the owner moves policy, procurement and roadmap to the target state
 
-With the ranking in place, the policy moves to the target state. Every new connection, product and partner agreement is checked against post-quantum requirements before it goes live. Procurement asks suppliers for their cryptographic details and migration plans. The roadmap then sequences the replacement of existing cryptography by risk, so the most exposed systems move first.
+With the ranking in place, the policy moves to the target state. Every new connection, product and partner agreement is checked against post-quantum requirements before it goes live. Procurement follows the same rule: CISA's January 2026 guidance urges agencies and critical-infrastructure operators to buy only post-quantum-capable products in categories where such tools are already widely available. The roadmap then sequences the replacement of existing cryptography by risk, so the most exposed systems move first.
 
 ## Who owns it: one central hub
 
@@ -578,6 +596,13 @@ async function createPost(post) {
   if (checkRes.ok) {
     const checkJson = await checkRes.json();
     if (checkJson.data && checkJson.data.length > 0) {
+      const existingId = checkJson.data[0].documentId || checkJson.data[0].id;
+      if (process.env.UPDATE_SLUG && process.env.UPDATE_SLUG === post.slug) {
+        const { featuredImageUrl, ...fields } = post;
+        const upd = await fetch(`${STRAPI_URL}/api/articles/${existingId}`, { method: "PUT", headers, body: JSON.stringify({ data: fields }) });
+        console.log(upd.ok ? `  UPDATED: ${post.slug}` : `  FAIL updating ${post.slug}: HTTP ${upd.status} ${(await upd.text()).substring(0, 300)}`);
+        return existingId;
+      }
       console.log(`  SKIP (exists): ${post.slug}`);
       return checkJson.data[0].documentId || checkJson.data[0].id;
     }
