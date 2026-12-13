@@ -528,6 +528,40 @@ If you want the answer for your own firm rather than the general shape of it, [b
 For teams building the capability in-house, [ISO 22301 Lead Implementer](/training/iso-22301-lead-implementer.html) covers the continuity management system and the business impact analysis inside it, [ISO 31000 Risk Manager](/training/iso-31000-risk-manager.html) covers risk criteria and the wider risk management process, and [DORA Lead Manager](/training/dora-lead-manager.html) covers the regulation end to end.
 
 Twenty-two articles are waiting on a number. It is worth knowing where yours came from.`
+  },
+  {
+    title: "Post-quantum cryptography: who owns it, and who carries the risk?",
+    slug: "post-quantum-cryptography-who-owns-it",
+    publishedDate: "2026-12-13",
+    excerpt: "Cryptography is used by every team and owned by none. Post-quantum migration starts with one owner, one register, one risk method and one roadmap.",
+    metaTitle: "Post-quantum cryptography: who owns it, and who carries the risk?",
+    metaDescription: "Post-quantum migration needs one owner: a complete cryptographic register, one way to rank the risk, and a policy that checks every new connection against the target state.",
+
+    body: `The timeline is set. Under the EU roadmap for the transition to post-quantum cryptography, Member States should start the move by the end of 2026, and critical infrastructure should complete it as soon as possible, at the latest by the end of 2030.
+
+The first question is not which algorithm to choose. It is who owns the cryptography. Application teams use it, server teams use it, network, connectivity and VPN teams use it, and so does every partner on the other end of a connection. Each team owns its piece. Nobody owns the whole. And where nobody owns it, nobody carries the risk.
+
+## Step one: the owner builds a complete register
+
+A useful register brings every use of cryptography into one place. Each entry records where it is used, which algorithm and key length it relies on, which team is responsible, and which business process depends on it. The sources are well known: read-only access to the cloud key and certificate services, network scans that read certificates during the TLS handshake, scans of servers and code for libraries and key stores, and information from suppliers. Without an owner, each team keeps its own partial list, and the gaps sit exactly between the teams.
+
+## Step two: the owner sets one way to rank the risk
+
+A register shows the scale, and the scale is usually large. What turns it into a plan is a risk evaluation that ranks each entry by how long the protected data must stay confidential, how exposed the connection is, and how critical the supported process is. Data that must stay secret for ten years or more comes first, because it can be recorded today and decrypted later. Most enterprises have no established method for this ranking yet. It belongs in the risk management they already run, with a named owner who accepts or treats each risk.
+
+## Step three: the owner moves policy and roadmap to the target state
+
+With the ranking in place, the policy moves to the target state. Every new connection, product and partner agreement is checked against post-quantum requirements before it goes live. Procurement asks suppliers for their cryptographic details and migration plans. The roadmap then sequences the replacement of existing cryptography by risk, so the most exposed systems move first.
+
+## Who owns it: one central hub
+
+Post-quantum migration is a multidisciplinary task. It works when one central hub connects all teams and partners: one register they all contribute to, one risk method they all apply, and one owner who keeps the roadmap consistent and moving.
+
+That is where independent coordination helps. It keeps the register complete across team boundaries and keeps the priorities tied to the business, not to the loudest system owner.
+
+Read more about our approach to post-quantum migration:
+
+[Post-quantum cryptography migration](/post-quantum.html)`
   }
 ];
 
