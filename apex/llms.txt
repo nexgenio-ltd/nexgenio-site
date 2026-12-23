@@ -55,5 +55,6 @@ All seat prices shown are launch prices and apply to the 2026 cohorts.
 - [ICT risk control function](https://nexgenio.com/ict-risk-control-function.html) — Second-line monitoring, challenge and reporting for financial entities under DORA
 - [Red teaming](https://nexgenio.com/red-teaming.html) — Realistic attack scenarios on people, processes and technology, with partners
 - [Code review](https://nexgenio.com/code-review.html) — Source code examined for security flaws, with partners
+- [Security hardening](https://nexgenio.com/security-hardening.html) — Secure configuration baselines and vulnerability management, with partners
 - [GenioThek](https://nexgenio.com/geniothek.html) — Guides, mappings and templates by NexGenio
 - [Contact](https://nexgenio.com/contact.html) — Booking, email and phone
