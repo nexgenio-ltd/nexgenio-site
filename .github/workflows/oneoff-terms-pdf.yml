@@ -6,15 +6,20 @@ permissions:
   id-token: write
   contents: read
 jobs:
-  copy:
+  remove:
     runs-on: ubuntu-latest
     steps:
-      - name: Copy the public PDF
-        run: |
-          curl -sSf -o terms-of-sale-v0.1-draft.pdf https://assets.nexgenio.com/legal/terms-of-sale-v0.1-draft.pdf
-          file terms-of-sale-v0.1-draft.pdf; sha256sum terms-of-sale-v0.1-draft.pdf
-      - uses: actions/upload-artifact@v4
+      - uses: aws-actions/configure-aws-credentials@v4
         with:
-          name: terms-pdf
-          path: terms-of-sale-v0.1-draft.pdf
-          retention-days: 1
+          role-to-assume: arn:aws:iam::124971231536:role/NexgenioPublicDeployRole
+          aws-region: eu-central-1
+      - name: Delete exactly one file
+        run: |
+          set -euo pipefail
+          KEY=legal/terms-of-sale-v0.1-draft.pdf
+          curl -sSf -o cur.pdf "https://assets.nexgenio.com/$KEY"
+          echo "157b5e9b2e373b36458024c5a8d2679945791520ac971d7abc8bfe41bd9041ac  cur.pdf" | sha256sum -c
+          aws s3 rm "s3://nxg-assets/$KEY" --region eu-central-1
+          aws cloudfront create-invalidation --distribution-id E2CAYG5EO6VM6Q --paths "/$KEY" --query Invalidation.Status --output text
+          for i in 1 2 3 4 5 6; do sleep 10; code=$(curl -s -o /dev/null -w '%{http_code}' "https://assets.nexgenio.com/$KEY"); echo "status $code"; [ "$code" != 200 ] && exit 0; done
+          exit 1
