@@ -936,6 +936,254 @@ Independence deserves special attention. A virtual CISO who also sells products 
 Regulated organisations need accountable security leadership from day one. A virtual CISO provides it at the scale the organisation needs today, builds the management system that carries it, and prepares the ground for the internal team that follows.
 
 Read more about our [virtual CISO and ISMS ownership services](/vciso.html) and [ISO/IEC 27001](/iso-27001.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
+  },
+  {
+    title: "Who checks the people who run your controls?",
+    slug: "segregation-of-duties-iso-27001-nis2-dora",
+    publishedDate: "2026-12-23",
+    excerpt: "Segregation of duties is one of the oldest controls in information security. ISO/IEC 27001, DORA and the NIS2 implementing rules all require it. One principle sits underneath: the person who operates a control does not also judge whether it works.",
+    metaTitle: "Segregation of duties in ISO/IEC 27001, NIS2 and DORA",
+    metaDescription: "Where segregation of duties is required in ISO/IEC 27001 Annex A 5.3 and clause 9.2, DORA Article 6(4) and Delegated Regulation 2024/1774, and NIS2 Implementing Regulation 2024/2690, and how to apply it in practice.",
+
+    body: `An administrator creates a firewall rule, approves the change ticket, deploys it and later confirms in the quarterly review that every rule is justified. Each step is documented. Each step was done by the same person.
+
+On paper the control exists. In practice nobody has checked it.
+
+Segregation of duties is one of the oldest controls in information security. It is also one of the first to be quietly dropped when teams are small and work is urgent.
+
+## The principle
+
+The person who operates a control does not also judge whether it works. Requesting, approving, executing and verifying are separate roles. Where the same person must hold several of them, a second person or an automated check closes the gap.
+
+The goal is simple: an error or a misuse needs at least two people to go unnoticed.
+
+## Where it is required
+
+The same principle appears in the standards and in the obligations, in slightly different words.
+
+**ISO/IEC 27001:2022**
+
+- **Annex A 5.3, segregation of duties:** conflicting duties and conflicting areas of responsibility are segregated.
+- **Clause 5.3, roles, responsibilities and authorities:** top management assigns and communicates responsibilities and authorities for the management system.
+- **Clause 9.2, internal audit:** auditors are selected and audits conducted so that the process stays objective and impartial.
+
+ISO 22301 and ISO/IEC 42001 share the same clause structure for roles, internal audit and management review. The principle carries across every management system you run.
+
+**DORA, Regulation (EU) 2022/2554**
+
+- **Article 6(4):** financial entities ensure appropriate segregation and independence of ICT risk management functions, control functions and internal audit functions, according to the three lines of defence model or an internal risk management and control model.
+- **Delegated Regulation (EU) 2024/1774, Article 2:** the ICT security policies specify the segregation of duties arrangements in the context of the three lines of defence model, to avoid conflicts of interest.
+
+**NIS2 Implementing Regulation (EU) 2024/2690**
+
+- **Annex point 1.2.5:** conflicting duties and conflicting areas of responsibility are segregated, where applicable.
+
+The Implementing Regulation applies directly to digital infrastructure and digital service providers such as cloud, data centre and managed service providers. For every other entity under NIS2, it is the clearest description yet of what good practice under Article 21 looks like.
+
+## What it looks like in practice
+
+Segregation of duties works when it is designed into processes, not added as a rule on top.
+
+1. **Map the critical processes.** Change management, access management, payments, key management, backup and restore.
+2. **Split each process into roles.** Request, approve, execute, verify.
+3. **Find the conflicts.** Who holds two roles that should be separate? Privileged accounts and small teams are where they hide.
+4. **Separate or compensate.** Separate roles where you can. Where you cannot, add a compensating control: four-eyes approval, independent log review, automated alerts on self-approval.
+5. **Prove it.** Access reviews and change records show who did what. That evidence serves the ISO/IEC 27001 audit, the DORA control function and the NIS2 review at the same time.
+
+## Small teams
+
+Segregation of duties is often treated as something only large organisations can afford. The rules recognise this. DORA scales by proportionality, and the NIS2 Implementing Regulation says "where applicable".
+
+A small team still gains a great deal from it. One external reviewer, a monthly check of privileged activity or a second approver for high-risk changes already covers most of the exposure.
+
+## The step beyond
+
+Segregation of duties separates people within a process. The same logic, applied to the organisation as a whole, gives you the lines of defence: those who run the risk, those who oversee it, and those who give independent assurance. That is the subject of our next article.
+
+**Sources**
+
+- ISO/IEC 27001:2022, [iso.org/standard/27001](https://www.iso.org/standard/27001)
+- DORA, Regulation (EU) 2022/2554, [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2554/oj)
+- Delegated Regulation (EU) 2024/1774, [EUR-Lex](https://eur-lex.europa.eu/eli/reg_del/2024/1774/oj)
+- NIS2 Implementing Regulation (EU) 2024/2690, [EUR-Lex](https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj)
+
+Build segregation of duties into one management system with [ISO 27001 implementation](/iso-27001.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
+  },
+  {
+    title: "The lines of defence are a foundation for every management system",
+    slug: "three-lines-of-defence-every-management-system",
+    publishedDate: "2026-12-23",
+    excerpt: "DORA names the three lines of defence outright. ISO/IEC 27001, ISO 22301, ISO/IEC 42001 and NIS2 need the same structure underneath. Where a full second line is out of reach, an external risk function can take that role.",
+    metaTitle: "Three lines of defence beyond DORA: ISO 27001, NIS2 and every management system",
+    metaDescription: "Why the three lines model is a foundational governance principle for ISO/IEC 27001, ISO 22301, ISO/IEC 42001, NIS2 and DORA, what each line does, and how an external risk function fills the second line.",
+
+    body: `Most people meet the three lines of defence through banking regulation. DORA names the model outright, and supervisors ask for it by name.
+
+That makes it look like a financial services requirement. It is broader than that. Every management system needs the same structure underneath, whether it is built on ISO/IEC 27001, ISO 22301 or ISO/IEC 42001, and whether the obligation is NIS2, DORA or the EU AI Act.
+
+## Three roles, kept apart
+
+The Institute of Internal Auditors describes the model as three roles that work together under the governing body.
+
+- **First line:** management and the teams who run the processes. They own the risk and operate the controls.
+- **Second line:** risk management and compliance functions. They set the framework, monitor and challenge the first line.
+- **Third line:** internal audit. It gives the governing body independent assurance that the first two lines work.
+
+The governing body sets the direction and the risk appetite, and holds all three to account.
+
+The value lies in the separation. The people who run the controls are close to the work. The second line has the distance to question them. The third line has the independence to tell the board how well both are doing.
+
+## Where the obligations ask for it
+
+**DORA** is explicit. Article 6(4) requires appropriate segregation and independence of ICT risk management functions, control functions and internal audit functions, according to the three lines of defence model or an internal risk management and control model. Article 5 places the overall responsibility for ICT risk on the management body.
+
+**NIS2** sets the same expectation in different words. Article 20 makes management bodies approve the cybersecurity risk-management measures and oversee their implementation. The Implementing Regulation (EU) 2024/2690 adds segregation of conflicting duties (Annex point 1.2.5) and an independent review of network and information security (Annex point 2.3).
+
+**The ISO management system standards** build the model into their clauses. ISO/IEC 27001, ISO 22301 and ISO/IEC 42001 share the same structure:
+
+- **Clause 5.3** assigns roles, responsibilities and authorities.
+- **Clause 9.2** requires internal audits that are objective and impartial.
+- **Clause 9.3** requires top management to review the management system.
+
+Read together, these clauses describe the three lines: an operating function, an overseeing function, and independent assurance reporting to top management.
+
+## Why it matters beyond the audit
+
+A management system without a working second line tends to drift. The operating team builds the controls, measures them and reports on them. The board sees green slides and has no independent view.
+
+With a working second line, risk decisions are challenged before the money is spent. Integrator concepts and change requests are tested against the risk appetite. The board receives a view that the operating team did not write.
+
+## When a full second line is out of reach
+
+Many organisations under NIS2 have no risk department, and many smaller financial entities have a control function of one person. The model still applies. It scales.
+
+**An external risk function can take the second-line role:**
+
+- It maintains the risk framework and the risk register
+- It monitors threats, regulation and suppliers on an ongoing basis
+- It challenges first-line decisions with independence
+- It reports to the management body in terms the board can act on
+
+The operating team keeps ownership of the risk. The external function provides the distance and the challenge that the model needs.
+
+## One structure for every obligation
+
+The three lines model is a foundational governance principle. Built once, it serves ISO/IEC 27001, ISO 22301 and ISO/IEC 42001, and it meets the oversight expectations of NIS2 and DORA in the same structure.
+
+**Sources**
+
+- The IIA, Three Lines Model, [theiia.org/ThreeLines](https://www.theiia.org/ThreeLines)
+- DORA, Regulation (EU) 2022/2554, [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2554/oj)
+- NIS2 Directive (EU) 2022/2555, [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)
+- NIS2 Implementing Regulation (EU) 2024/2690, [EUR-Lex](https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj)
+- ISO/IEC 27001:2022, [iso.org/standard/27001](https://www.iso.org/standard/27001)
+- ISO 22301:2019, [iso.org/standard/75106](https://www.iso.org/standard/75106.html)
+- ISO/IEC 42001:2023, [iso.org/standard/42001](https://www.iso.org/standard/42001)
+
+See how an external second line works in practice on our [vCISO page](/vciso.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
+  },
+  {
+    title: "Whoever advises should not sell the solution",
+    slug: "independent-advice-separate-from-implementation",
+    publishedDate: "2026-12-23",
+    excerpt: "When the adviser also implements, every recommendation carries a sales interest. Independent advice means requirements written from your risks and obligations, vendor-neutral evaluation of offers, and delivery checked against the requirements before you accept it.",
+    metaTitle: "Independent security advice: why advice and implementation belong apart",
+    metaDescription: "How separating security advice from implementation protects the client: requirements from risks and obligations, vendor-neutral evaluation, checks before acceptance and a clean procurement procedure.",
+
+    body: `An organisation asks its long-standing IT service provider how to meet its new security obligations. The answer arrives quickly: a list of products and services the provider happens to sell, with an implementation plan the provider would run.
+
+The advice may be good. The organisation has no way to know.
+
+## The conflict of interest
+
+When the same company advises and implements, every recommendation carries a sales interest. The scope tends to grow toward what the provider delivers. Alternatives that do not earn the provider anything are rarely on the table.
+
+This is a structural problem, not a question of honesty. It is the same reason the three lines model keeps the people who run controls apart from the people who oversee them. Advice and delivery work best in separate hands.
+
+## What independent advice gives you
+
+**Requirements from your risks and obligations.** Service descriptions are written from the business processes you need to protect and the obligations you need to meet. They describe outcomes, not products.
+
+**Vendor-neutral evaluation.** Eligibility and award criteria are set before the offers arrive. They make the security level of each offer comparable, and the evaluation follows them.
+
+**Challenge during delivery.** Concepts, offers, change requests and evidence from the implementation partner are checked in your interest. Gaps and extra costs surface before they are paid for.
+
+**Checks before acceptance.** The implementation is tested against the requirements before you accept it. You accept what was delivered, measured against what you asked for.
+
+## In public procurement
+
+For public sector bodies and many operators of essential services, separation is also a question of procurement law. Under German procurement rules, for example, a company that has advised the contracting authority on a tender counts as previously involved (§ 7 VgV). If that involvement distorts competition and cannot be remedied, the company can be excluded from bidding (§ 124(1) No. 6 GWB).
+
+An independent adviser who never bids for the implementation keeps the procedure clean and the competition open.
+
+## Where it matters most under NIS2 and DORA
+
+Both regimes put supplier risk on the management body. NIS2 Article 21 includes supply chain security among the risk-management measures. DORA Articles 28 to 30 set out how financial entities manage ICT third-party risk, including the contractual terms.
+
+Every one of these duties starts at selection. The supplier you choose and the contract you sign fix most of the risk you will report on later. Independent advice at that point protects the decision.
+
+## How we work
+
+NexGenio advises and steers on the client side. Implementation partners deliver. We sell no products, licences or operating services, and we do not bid for the implementations we specify. That separation is the basis of everything we recommend.
+
+**Sources**
+
+- NIS2 Directive (EU) 2022/2555, [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)
+- DORA, Regulation (EU) 2022/2554, [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2554/oj)
+- Vergabeverordnung, § 7, [gesetze-im-internet.de](https://www.gesetze-im-internet.de/vgv_2016/__7.html)
+- Gesetz gegen Wettbewerbsbeschränkungen, § 124, [gesetze-im-internet.de](https://www.gesetze-im-internet.de/gwb/__124.html)
+
+Read more about [independent third-party selection and risk](/third-party.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
+  },
+  {
+    title: "Can your board show it is in control?",
+    slug: "external-governance-board-in-control",
+    publishedDate: "2026-12-23",
+    excerpt: "Supervisors, auditors and partners now ask who decides, who owns which risk, and whether that holds up. External governance gives the board a clear map of decision rights, an outside view of the structure, and evidence of control at any time.",
+    metaTitle: "External governance: how a board shows it is in control",
+    metaDescription: "What NIS2 Article 20, DORA Article 5 and the ISO management system standards expect from management bodies, and how external governance gives boards decision rights, risk ownership and evidence of control.",
+
+    body: `A supervisor asks the management board three questions. Who decides on cybersecurity risk? Who owns each of the main risks? How do you know the arrangements work?
+
+Many boards can answer the first. Fewer can answer the second with names. Very few can answer the third with evidence that someone outside the operating team has checked.
+
+## What the obligations expect
+
+**NIS2, Article 20:** management bodies approve the cybersecurity risk-management measures, oversee their implementation and can be held liable for infringements. Members of management bodies follow training so they can identify risks and assess the practices.
+
+**DORA, Article 5:** the management body defines, approves, oversees and is responsible for the ICT risk management framework. It sets the risk tolerance and keeps its knowledge current.
+
+**ISO management system standards:** clause 5.1 asks top management to demonstrate leadership and commitment, clause 5.3 to assign roles and authorities, and clause 9.3 to review the management system at planned intervals. ISO/IEC 27001, ISO 22301 and ISO/IEC 42001 share this structure.
+
+The common thread is accountability at the top, backed by evidence.
+
+## Three things a board needs
+
+**A clear map of decision rights and risk ownership.** Who decides what, at which threshold, and who owns each material risk. Written down, approved and known in the organisation.
+
+**An outside view of whether the structure works.** The operating team is close to the work and reports on its own performance. An external view tests whether committees decide what they should, whether risk owners act, and whether escalation reaches the board in time.
+
+**Evidence of control, available at any time.** Minutes of decisions, risk acceptances with owners and dates, management reviews with actions. Evidence that a supervisor, an auditor or a key customer can follow.
+
+## How external governance works
+
+External governance gives the board an independent partner for these questions. It reviews the governance structure against the obligations and the standards the organisation follows. It translates technical risk into business terms the board can decide on. It checks at agreed intervals whether decisions are taken and followed through, and reports to the board directly.
+
+The board keeps the accountability. External governance gives it the means to exercise it, and the record to show it.
+
+## The benefit
+
+A board that can show it is in control answers supervisors with confidence, passes audits on governance as well as controls, and earns trust from customers and partners who depend on it. Above all, it steers security as part of the business, with decisions it understands and owns.
+
+**Sources**
+
+- NIS2 Directive (EU) 2022/2555, [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)
+- DORA, Regulation (EU) 2022/2554, [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2554/oj)
+- ISO/IEC 27001:2022, [iso.org/standard/27001](https://www.iso.org/standard/27001)
+- ISO 22301:2019, [iso.org/standard/75106](https://www.iso.org/standard/75106.html)
+- ISO/IEC 42001:2023, [iso.org/standard/42001](https://www.iso.org/standard/42001)
+
+See how we build [one management system for all your obligations](/integration.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
   }
 ];
 
