@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DORA Compliance &amp; Register of Information | NexGenio</title>
-  <meta name="description" content="DORA compliance for financial entities: a fixed-price DORA Diagnostic including register of information validation, and a done-for-you register fix before your 2027 submission.">
+  <meta name="description" content="DORA compliance for financial entities: an external ICT risk function as your second line, a fixed-price DORA Diagnostic across all five pillars, and your register of information fixed.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://nexgenio.com/dora.html">
-  <meta property="og:title" content="DORA compliance, ready for your 2027 register submission">
-  <meta property="og:description" content="A fixed-price DORA Diagnostic across all five pillars, including validation of your register of information against the supervisory rules, and a done-for-you Register Fix before the Q1 2027 submission.">
+  <meta property="og:title" content="DORA compliance, built and run with you">
+  <meta property="og:description" content="An external ICT risk function as your second line, a fixed-price Diagnostic across all five DORA pillars, and your register of information ready for the 2027 submission.">
   <meta property="og:image" content="https://nexgenio.com/brand/og-nexgenio.png">
   <meta property="og:url" content="https://nexgenio.com/dora.html">
   <meta property="og:type" content="website">
@@ -17,112 +17,10 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{font-family:Arial,Helvetica,sans-serif;color:#333;background:#fff;line-height:1.65}
-    :root{--t:#215675;--o:#f6911b;--g:#3c9a00;--tm:#2d6e94;--tl:#e6eef3;--bg:#f8f9fb;--lg:#666;--w-col:820px}
-
-    header{background:#fff;border-bottom:2px solid var(--tl);position:sticky;top:0;z-index:100;box-shadow:0 1px 12px rgba(33,86,117,.06)}
-    .hi{max-width:1140px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:var(--nav-h,92px)}
-    .brand{display:flex;align-items:center;gap:20px;text-decoration:none}
-    .brand img{width:var(--logo-w,230px);height:auto;display:block}
-    nav{display:flex;gap:32px}
-    nav a{color:var(--t);text-decoration:none;font-size:var(--nav-fs,18px);font-weight:600;letter-spacing:.2px}
-    nav a:hover{color:var(--o)}
-
-    .hero{background:linear-gradient(150deg,#162f40 0%,var(--t) 55%,var(--tm) 100%);padding:100px 32px 92px;text-align:center}
-    .hero h1{font-size:clamp(28px,4vw,50px);font-weight:bold;color:#fff;line-height:1.18;margin-bottom:20px;max-width:880px;margin-inline:auto;text-wrap:balance}
-    /* the highlighted phrase here is five words long, so it wraps rather than
-       forcing a single line the way the shorter NIS2 highlight does */
-    .hero h1 em{color:var(--o);font-style:normal;white-space:normal}
-    .hero p{font-size:18px;color:rgba(255,255,255,.85);max-width:680px;margin:0 auto 36px;line-height:1.7}
-    .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:44px}
-    .tag{color:#DCE6EE;font-size:14px;font-weight:600;padding:0 12px;border-left:1px solid rgba(255,255,255,.35)}.tag:first-child{border-left:0}
-    .btn{display:inline-block;background:var(--o);color:#fff;font-size:15px;font-weight:bold;padding:15px 40px;border-radius:4px;text-decoration:none;letter-spacing:.2px;border:none;cursor:pointer;font-family:inherit;line-height:1.4}
-    .btn:hover{background:#d97a0f}
-    .btn.alt2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45);padding:13px 38px}
-    .btn.alt2:hover{background:rgba(255,255,255,.1)}
-    .cta-pair{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center}
-    .cta-pair.left{justify-content:flex-start}
-    .btn.ghost{background:transparent;color:var(--t);border:2px solid var(--t);padding:13px 38px}
-    .btn.ghost:hover{background:var(--tl)}
-
-    section{padding:88px 32px}
-    .inn{max-width:var(--w-col);margin:0 auto}
-    .inn.read{max-width:var(--w-col)}
-    .sl{font-size:11px;font-weight:700;letter-spacing:2.5px;color:var(--o);text-transform:uppercase;margin-bottom:8px}
-    .st{font-size:clamp(22px,3vw,36px);font-weight:bold;color:var(--t);margin-bottom:14px;line-height:1.2}
-    .ss{font-size:16px;color:var(--lg);margin-bottom:52px;line-height:1.75}
-    .alt{background:var(--bg)}
-
-    /* the differentiator band: the one claim on this page that no competitor makes */
-    .diff{background:var(--t);padding:52px 32px}
-    .diff p{max-width:880px;margin:0 auto;text-align:center;font-size:clamp(18px,2.4vw,26px);line-height:1.5;color:#fff;font-weight:bold}
-    .diff p em{color:var(--o);font-style:normal}
-
-    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-    .card{background:#fff;border-radius:6px;padding:32px 28px;border-top:3px solid var(--t);box-shadow:0 2px 12px rgba(33,86,117,.06)}
-    .card.b{border-top-color:var(--tm)}
-    .card.c{border-top-color:var(--o)}
-    .card h3{font-size:17px;color:var(--t);font-weight:bold;margin-bottom:10px}
-    .card p{font-size:14px;color:#555;line-height:1.7}
-    .card p+p{margin-top:10px}
-    .chip{display:inline-block;font-size:10px;font-weight:700;background:var(--tl);color:var(--t);padding:3px 10px;border-radius:10px;margin-bottom:12px;letter-spacing:.4px;text-transform:uppercase}
-    .chip.c{background:#fff3e0;color:#b86800}
-
-    .duties{list-style:none;padding:0}
-    .duties li{font-size:15px;color:#444;padding:11px 0;border-bottom:1px solid var(--tl);display:flex;gap:10px}
-    .duties li::before{content:"▸";color:var(--t);flex-shrink:0}
-    .fineprint{font-size:13px;color:var(--lg);margin-top:16px;line-height:1.7}
-
-    .step{background:#fff;border-radius:6px;padding:30px 26px;border-top:3px solid var(--t);box-shadow:0 2px 8px rgba(33,86,117,.05)}
-    .step-n{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--o);text-transform:uppercase;margin-bottom:10px}
-    .step h4{font-size:17px;font-weight:bold;color:var(--t);margin-bottom:6px}
-    .step .price{font-size:13px;font-weight:700;color:var(--tm);margin-bottom:12px}
-    .step p{font-size:14px;color:#555;line-height:1.7}
-    .step p+p{margin-top:12px}
-    .step h5{font-size:14px;font-weight:bold;color:var(--t);margin:16px 0 4px}
-
-    .stat-box{background:#fff;border-left:3px solid var(--o);border-radius:6px;padding:32px 30px;box-shadow:0 2px 12px rgba(33,86,117,.06);margin-top:30px}
-    .stat-box .k{font-size:38px;font-weight:bold;color:var(--t);line-height:1;margin-bottom:10px}
-    .stat-box p{font-size:15px;color:#444;line-height:1.8}
-
-    .guide{width:100%;border-collapse:collapse;margin-bottom:8px}
-    .guide th,.guide td{text-align:left;font-size:15px;padding:14px 12px;border-bottom:1px solid var(--tl)}
-    .guide th{font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--t)}
-    .guide td:last-child{font-weight:bold;color:var(--t);white-space:nowrap}
-
-    .faq-item{border-bottom:1px solid var(--tl)}
-    .faq-item summary{font-size:16px;font-weight:600;color:var(--t);padding:20px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
-    .faq-item summary::-webkit-details-marker{display:none}
-    .faq-item summary::after{content:"+";font-size:22px;color:var(--o);flex-shrink:0}
-    .faq-item[open] summary::after{content:"−"}
-    .faq-item .faq-a{font-size:15px;color:#444;line-height:1.8;padding:0 0 22px}
-
-    .cta-band{background:var(--t);text-align:center;padding:76px 32px}
-    .cta-band h2{font-size:clamp(22px,3vw,32px);color:#fff;font-weight:bold;margin-bottom:16px}
-    .cta-band p{font-size:16px;color:rgba(255,255,255,.75);max-width:640px;margin:0 auto 32px;line-height:1.75}
-
-    footer{background:#162f40;padding:56px 32px 28px}
-    .footer-inner{max-width:1140px;margin:0 auto}
-    .footer-top{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-bottom:40px}
-    .fn{font-size:18px;font-weight:bold;color:#fff;margin-bottom:4px}
-    .ft{font-size:13px;color:rgba(255,255,255,.55)}
-    .footer-cols{display:flex;gap:56px;flex-wrap:wrap}
-    .footer-col h5{font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--o);margin-bottom:14px}
-    .footer-col a{display:block;font-size:13px;color:rgba(255,255,255,.65);text-decoration:none;padding:5px 0}
-    .footer-col a:hover{color:#fff}
-    .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:20px}
-    .footer-bottom p{font-size:12px;color:rgba(255,255,255,.45)}
-    @media(max-width:520px){section{padding:56px 20px}.hero{padding:64px 20px 56px}.diff{padding:40px 20px}.stat-box{padding:24px 22px}}
-    @media(max-width:900px){.grid3{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:680px){.grid2,.grid3{grid-template-columns:1fr}.guide td:last-child{white-space:normal}}
-  </style>
+  <link rel="preload" href="/tokens/fonts/red-hat-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/tokens/site.css">
 </head>
 <body>
-
 <!-- NAV --><style id="nav-align">header{padding:0 32px}.hi{padding-left:0;padding-right:0}.brand .pecb-mark{height:35px;width:auto;display:inline;object-fit:contain}@media(max-width:520px){header{padding:0 20px}}.hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px;flex-direction:column;justify-content:center;gap:5px;z-index:102}.hamburger span{display:block;width:24px;height:2.5px;background:#215675;border-radius:2px;transition:transform .3s,opacity .3s}.hamburger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}.mobile-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:2px solid #e6eef3;box-shadow:0 4px 16px rgba(33,86,117,.1);padding:16px 32px;z-index:101}.mobile-menu.open{display:flex;flex-direction:column;gap:0}.mobile-menu a{color:#215675;text-decoration:none;font-size:17px;font-weight:600;padding:14px 0;border-bottom:1px solid #e6eef3}.mobile-menu a:last-child{border-bottom:none}.mobile-menu a:hover,.mobile-menu a:active{color:#f6911b}@media(max-width:900px){.hamburger{display:flex}.brand-divider,.pecb-mark{display:none!important}}@media(max-width:520px){.mobile-menu{padding:12px 20px}}</style>
 <header>
   <div class="hi">
@@ -185,202 +83,97 @@
   window.addEventListener('cc:onChange',_nxgLoadAnalytics);
   document.addEventListener('DOMContentLoaded',function(){var lc=document.querySelector('.footer-col:last-child');if(lc){var a=document.createElement('a');a.href='#';a.textContent="Cookie Settings";a.setAttribute('data-cc','show-preferencesModal');a.onclick=function(e){e.preventDefault()};lc.appendChild(a);}});
 </script><script src="/tokens/nxg-events.js"></script><!-- /NAV -->
+<main class="sp">
+<section class="hero"><div class="w two"><div class="copy">
+<h1 class="md">DORA compliance, built and run with you.</h1>
+<p>One methodology across all five DORA pillars, from the first gap assessment to an external ICT risk function that works as your second line.</p>
+<a class="btn" href="https://calendly.com/toby-nexgenio/scope_check" target="_blank" rel="noopener" data-lead="dora_scope_call" data-lead-position="hero">Book a 20-minute scope call</a>
+<p class="alt"><a href="#register">Register of information for 2027</a></p></div>
+<div class="fig"><svg id="fig" role="img" aria-label="The five DORA pillars come together in one ICT risk framework"></svg></div>
+</div></section>
 
-<div class="hero">
-  <h1>DORA compliance, ready for your <em>2027 register submission</em></h1>
-  <p>Your register of information is due in the first quarter of 2027, with a reference date of 31 December 2026. We check where your DORA programme stands, validate your register against the supervisory rules, and fix what needs fixing — at a fixed price.</p>
-  <div class="tags">
-    <span class="tag">Register of information</span>
-    <span class="tag">Critical or important functions</span>
-    <span class="tag">Article 30 contracts</span>
-    <span class="tag">Five DORA pillars</span>
-    <span class="tag">Q1 2027 submission</span>
-  </div>
-  <div class="cta-pair">
-    <a class="btn" href="https://calendly.com/toby-nexgenio/scope_check" data-lead="dora_scope_call" data-lead-position="hero">Book a 20-minute scope call</a>
-    <a class="btn alt2" href="/dora-register-of-information.html" data-lead="dora_sheet" data-lead-position="hero">Download the free register data collection sheet</a>
-  </div>
-</div>
+<section class="w sec" id="ict-risk-function"><h2>External ICT risk function: your second line under DORA</h2>
+<p class="lead">DORA asks financial entities to place responsibility for ICT risk with a control function that is independent enough to challenge. In many firms that function is one person with three other jobs.</p>
+<p class="lead">We work as your external second line. We support your control function, or take on its tasks within the limits your supervisor accepts.</p>
+<div class="l3"><div class="bd"><b>Your management body</b><span>Sets direction and risk tolerance, and decides.</span></div>
+<div class="c"><small>First line</small><b>Your teams</b><p>Run the business and IT, own the risk and operate the controls.</p></div>
+<div class="c us"><small>Second line</small><b>NexGenio</b><p>Sets the framework with you, watches ICT risk, challenges decisions and reports to your management body.</p></div>
+<div class="c"><small>Third line</small><b>Internal audit</b><p>Checks independently that the first two lines work.</p></div></div>
+<ul class="does">
+<li><h3>Framework and risk register, kept alive</h3><p>Your ICT risk framework, policies and risk register maintained as your business, systems and suppliers change.</p></li>
+<li><h3>Risks assessed, decisions challenged</h3><p>ICT risks assessed and treatment plans followed up, with first-line decisions challenged from an independent position.</p></li>
+<li><h3>Third-party risk and register, kept current</h3><p>ICT providers, contracts and critical or important functions under watch, with your register of information maintained all year.</p></li>
+<li><h3>Reporting your board can act on</h3><p>Risk tolerance, key risk indicators and open decisions, set out for your management body in clear language.</p></li>
+<li><h3>The yearly framework review</h3><p>The review of your ICT risk framework prepared and documented, with the report ready when your authority asks for it.</p></li>
+<li><h3>Changes seen early</h3><p>Threats, supervisory updates and supplier changes followed, with a clear view of what each one means for you.</p></li>
+</ul>
+<p class="resp"><b>Clear responsibility.</b> Your management body stays responsible for ICT risk, and your teams keep ownership of their risks. We bring the distance, the method and the capacity.</p></section>
 
-<div class="diff">
-  <p>We establish <em>risk ownership and responsibility at every link of your ICT contract chain</em> — from your function, through your provider, to their subcontractors.</p>
-</div>
+<section class="how"><div class="w"><h2>All five DORA pillars</h2><p class="sub">The Diagnostic looks at every one of them. You then fix what matters for your firm.</p>
+<ul class="pil">
+<li><h3>ICT risk management<small>Articles 5 to 16</small></h3><p>Governance and roles, the ICT risk framework, asset and dependency mapping, protection and detection measures, continuity and recovery. Sized to the full or the simplified framework.</p></li>
+<li><h3>Incident management<small>Articles 17 to 23</small></h3><p>Classification criteria, the reporting process and responsibilities, so a major incident reaches your authority on time and complete.</p></li>
+<li><h3>Resilience testing<small>Articles 24 to 27</small></h3><p>A risk-based testing programme with findings followed through to closure. Threat-led penetration testing where your authority requires it.</p></li>
+<li><h3>ICT third-party risk<small>Articles 28 to 30</small></h3><p>Your third-party strategy, critical or important function classification, Article 30 contract clauses, exit strategies and the register of information.</p></li>
+<li><h3>Information sharing<small>Article 45, voluntary</small></h3><p>Arrangements for exchanging threat information with other financial entities, where they add value for you.</p></li>
+</ul></div></section>
 
-<section>
-  <div class="inn read">
-    <div class="sl">The deadline</div>
-    <h2 class="st">Your 2027 submission window</h2>
-    <p class="ss">The reference date is fixed for everyone. The window, the format and the portal are set by your own authority, and they are not the same.</p>
-    <ul class="duties">
-      <li>Reference date for the register: 31 December 2026</li>
-      <li>Collection by national authorities in Q1 2027 — for example CySEC by 28 February, MFSA from 1 January to 22 March, ACPR by 31 March</li>
-      <li>Formats differ by authority: xBRL-CSV, plain CSV or the authority's own template</li>
-      <li>Some authorities require registration on their reporting portal beforehand</li>
-    </ul>
-    <p class="fineprint">Dates as published by the authorities at the time of writing — check your authority's current notice.</p>
-    <div class="stat-box">
-      <div class="k">6.5%</div>
-      <p>In the ESAs' 2024 dry run, only 6.5% of registers passed all data-quality checks. Most errors were missing mandatory fields, invalid LEIs and inconsistent identifiers across templates.</p>
-    </div>
-  </div>
-</section>
+<section class="w sec how" style="background:none"><h2>Three steps, and you can stop after any of them</h2><p class="sub">Each step ends with a deliverable you keep and a fixed price for the next one.</p>
+<div class="stages">
+<div class="stp"><b>DORA Diagnostic</b><span class="pr">from €6,000, fixed price</span><span>A gap assessment across all five pillars, including validation of your register of information against the supervisory rules. You receive a prioritised findings list and a fixed price for anything that needs fixing.</span></div>
+<div class="stp"><b>Fix</b><h4>DORA Readiness</h4><span class="pr">from €18,000</span><span>ICT risk framework, Article 30 contracts, incident classification and reporting, business continuity.</span><h4>Register Fix</h4><span class="pr">from €8,000</span><span>Your register completed, corrected and delivered as a validated submission package.</span></div>
+<div class="go"><b>Run</b><span class="pr">ongoing, optional</span><span>We run your external ICT risk function as your second line, with your register and third-party risk kept current.</span><span>Price set after the Diagnostic, by size and complexity.</span></div>
+</div></section>
 
-<section class="alt">
-  <div class="inn">
-    <div class="sl">How we work</div>
-    <h2 class="st">Three steps, and you can stop after any of them</h2>
-    <p class="ss">One methodology from the first assessment through to ongoing operation. Each step ends with a deliverable you keep and a fixed price for the next one.</p>
-    <div class="grid3">
+<section class="w sec" id="register" style="padding-top:0"><h2>Register of information: your 2027 submission</h2>
+<p class="lead">We do the work, not just the checking: critical or important function classification, links between functions, contracts and ICT services, provider and subcontractor data, and LEI corrections, delivered in your authority's format.</p>
+<div class="regd"><div><h3>The window</h3><ul style="margin-top:14px">
+<li>Reference date for the register: <b>31 December 2026</b></li>
+<li>Collection by national authorities in the first quarter of 2027, for example CySEC by 28 February, MFSA from 1 January to 22 March, ACPR by 31 March</li>
+<li>Formats differ by authority: xBRL-CSV, plain CSV or the authority's own template</li>
+<li>Some authorities require registration on their reporting portal beforehand</li></ul>
+<p style="font-size:16px;margin-top:14px">Dates as published by the authorities at the time of writing. Check your authority's current notice.</p></div>
+<div><div class="big">6.5%</div><p>In the ESAs' 2024 dry run, only 6.5% of registers passed all data-quality checks. Most errors were missing mandatory fields, invalid LEIs and inconsistent identifiers across templates.</p></div>
+<div><h3>Size guide for the Register Fix</h3><table class="sz"><thead><tr><th>ICT third-party arrangements</th><th>Register Fix</th></tr></thead><tbody><tr><td>Up to 25</td><td>€8,000 to 10,000</td></tr><tr><td>25 to 75</td><td>€10,000 to 15,000</td></tr><tr><td>More than 75, or a group with several entities</td><td>On request</td></tr></tbody></table><p style="font-size:16px;margin-top:14px">Final fixed price after the Diagnostic or a short look at your current register.</p></div>
+<div><h3>Tools validate your register. We fix it.</h3><p style="margin-top:12px">Practical depth in ICT contract chains: provider, carrier and subcontractor relationships, resilience against SLAs, data governance. We establish risk ownership and responsibility at every link of the chain, from your function through your provider to their subcontractors.</p><a class="lnk" href="/dora-register-of-information.html" data-lead="dora_sheet" data-lead-position="mid">Download the free register data collection sheet</a><a class="lnk" href="/dora-register-of-information.html">Read the register field guide</a></div></div></section>
 
-      <div class="step">
-        <div class="step-n">Step 1</div>
-        <h4>DORA Diagnostic</h4>
-        <div class="price">from €6,000, fixed price</div>
-        <p>A gap assessment across all five DORA pillars — ICT risk management, incident management, resilience testing, ICT third-party risk and information sharing — including validation of your register of information against the supervisory validation rules.</p>
-        <p>You receive a prioritised findings list and a fixed price for anything that needs fixing.</p>
-      </div>
+<section class="who"><div class="w g2"><h2>Who we work with</h2><div>
+<h3>Financial entities</h3><p>Payment institutions, e-money institutions, crypto-asset service providers, investment firms and management companies, whether or not they have their own security team.</p>
+<h3>Smaller firms under the simplified framework</h3><p>Article 16 gives certain smaller entities a lighter set of ICT risk rules. We establish whether you qualify and size the work to match.</p>
+<a class="lnk" href="/dora-article-16.html">Check the Article 16 simplified framework</a><a class="lnk" href="/dora-mapping.html">See the DORA requirements mapping</a></div></div></section>
 
-      <div class="step">
-        <div class="step-n">Step 2</div>
-        <h4>Fix</h4>
-        <div class="price">from €8,000</div>
-        <h5>Register Fix (from €8,000)</h5>
-        <p>We do the work, not just the checking. Critical or important function classification, links between functions, contracts and ICT services, provider and subcontractor data collection, LEI corrections — delivered as a validated submission package in your authority's format.</p>
-        <h5>DORA Readiness (from €18,000)</h5>
-        <p>Where the Diagnostic finds wider gaps — ICT risk framework, third-party contracts under Article 30, incident classification and reporting, business continuity.</p>
-      </div>
+<section class="w sec faq"><h2>Frequently asked</h2><div class="fq">
+<details open><summary>Can the ICT risk function be external?</summary><p>DORA allows financial entities to use external undertakings to verify compliance with the ICT risk requirements, in line with the sector rules that apply to them. Your firm stays fully responsible. We settle with you, before we start, which tasks we take on and which stay in-house, so the set-up fits your size and your supervisor's expectations.</p></details>
+<details><summary>Does our firm need a control function for ICT risk?</summary><p>DORA asks every financial entity other than microenterprises to assign responsibility for managing and overseeing ICT risk to a control function with an appropriate level of independence. Firms under the simplified framework in Article 16 follow a lighter set of rules. The scope call establishes which side you are on.</p></details>
+<details><summary>We already use a register tool. Do we still need this?</summary><p>A tool checks the format. The Diagnostic checks whether your content is right: classification, links between templates, and the data from your providers.</p></details>
+<details><summary>We have no register yet. Is it too late?</summary><p>No, but the window is short. The reference date is 31 December 2026 and national collections run in the first quarter of 2027, so provider data needs to be collected now.</p></details>
+<details><summary>Which format does our authority require?</summary><p>It depends on the authority: xBRL-CSV, plain CSV or the authority's template. We deliver in the format yours requires.</p></details>
+<details><summary>What does the Diagnostic cost?</summary><p>From €6,000, fixed price, including register validation. You know the price before we start.</p></details>
+<details><summary>Do you work with our existing advisers or tools?</summary><p>Yes. We fill the gap between the tool and your team.</p></details>
+</div></section>
 
-      <div class="step">
-        <div class="step-n">Step 3</div>
-        <h4>Run</h4>
-        <div class="price">optional</div>
-        <p>Keep your register and third-party risk current, or let us run your DORA ICT risk function on an ongoing basis.</p>
-      </div>
-
-    </div>
-    <div class="cta-pair left" style="margin-top:40px">
-      <a class="btn" href="https://calendly.com/toby-nexgenio/scope_check" data-lead="dora_scope_call" data-lead-position="mid">Book a 20-minute scope call</a>
-      <a class="btn ghost" href="/dora-register-of-information.html" data-lead="dora_sheet" data-lead-position="mid">Download the free register data collection sheet</a>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="inn read">
-    <div class="sl">Register Fix</div>
-    <h2 class="st">Size guide</h2>
-    <p class="ss">The work scales with the number of ICT third-party arrangements in your register, so the price does too.</p>
-    <table class="guide">
-      <thead>
-        <tr><th>ICT third-party arrangements</th><th>Register Fix</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Up to 25</td><td>€8,000–10,000</td></tr>
-        <tr><td>25 to 75</td><td>€10,000–15,000</td></tr>
-        <tr><td>More than 75, or a group with several entities</td><td>On request</td></tr>
-      </tbody>
-    </table>
-    <p class="fineprint">Final fixed price after the Diagnostic or a short look at your current register.</p>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="inn">
-    <div class="sl">Who it is for</div>
-    <h2 class="st">Financial entities that must submit a register</h2>
-    <div class="grid2">
-      <div class="card">
-        <span class="chip">In scope</span>
-        <h3>Entities we work with</h3>
-        <p>Payment institutions, e-money institutions, crypto-asset service providers, investment firms and management companies that must submit a register of information and want it right the first time — whether or not they have their own security team.</p>
-      </div>
-      <div class="card c">
-        <span class="chip c">Why NexGenio</span>
-        <h3>What makes the difference</h3>
-        <p><strong>Tools validate your register. We fix it.</strong></p>
-        <p>Practical depth in ICT contract chains: provider, carrier and subcontractor relationships, resilience against SLAs, data governance.</p>
-        <p>One methodology from Diagnostic to ongoing operation — you keep everything we build.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="inn read">
-    <div class="sl">Questions</div>
-    <h2 class="st">Frequently asked</h2>
-    <div>
-      <details class="faq-item">
-        <summary>We already use a register tool. Do we still need this?</summary>
-        <div class="faq-a">A tool checks the format. The Diagnostic checks whether your content is right — classification, links between templates, and the data from your providers.</div>
-      </details>
-      <details class="faq-item">
-        <summary>We have no register yet. Is it too late?</summary>
-        <div class="faq-a">No, but the window is short. Starting in November or December leaves time to collect provider data before the first-quarter deadlines.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Which format does our authority require?</summary>
-        <div class="faq-a">It depends on the authority — xBRL-CSV, plain CSV or the authority's template. We deliver in the format yours requires.</div>
-      </details>
-      <details class="faq-item">
-        <summary>What does the Diagnostic cost?</summary>
-        <div class="faq-a">From €6,000, fixed price, including register validation. You know the price before we start.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Do you work with our existing advisers or tools?</summary>
-        <div class="faq-a">Yes. We fill the gap between the tool and your team.</div>
-      </details>
-    </div>
-    <p style="margin-top:36px;font-size:14px;color:#666">Related reference: <a href="/dora-register-of-information.html" style="color:var(--t);font-weight:600">the register of information field guide</a>.</p>
-  </div>
-</section>
-
-<div class="cta-band">
-  <h2>Start before the window opens</h2>
-  <p>Nobody collects before January, which makes November and December the months the work actually fits in. A short call establishes the shape of your register and the fixed price to put it right.</p>
-  <div class="cta-pair">
-    <a class="btn" href="https://calendly.com/toby-nexgenio/scope_check" data-lead="dora_scope_call" data-lead-position="closing">Book a 20-minute scope call</a>
-    <a class="btn alt2" href="/dora-register-of-information.html" data-lead="dora_sheet" data-lead-position="closing">Download the free register data collection sheet</a>
-  </div>
-</div>
-
-<footer style="background:#EEF3F6;color:#4A5A69;padding:0;border-top:3px solid #215675">
-<div style="max-width:1200px;margin:0 auto;padding:56px 32px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:28px;font-size:14px;line-height:2">
-<div style="display:flex;flex-direction:column">
-<span style="color:#215675;font-weight:700;font-size:16px;line-height:1.4">NexGenio</span>
-<span style="line-height:1.5;margin-top:8px">Operational resilience and security, integrated.</span>
-</div>
-<div style="display:flex;flex-direction:column">
-<span style="color:#215675;font-weight:700">Services</span>
-<a href="/strategy.html" style="color:#4A5A69;text-decoration:none">Strategy</a><a href="/architecture.html" style="color:#4A5A69;text-decoration:none">Architecture</a><a href="/implementation.html" style="color:#4A5A69;text-decoration:none">Implementation</a><a href="/integration.html" style="color:#4A5A69;text-decoration:none">Integration</a><a href="/vciso.html" style="color:#4A5A69;text-decoration:none">vCISO</a>
-</div>
-<div style="display:flex;flex-direction:column">
-<span style="color:#215675;font-weight:700">Obligations</span>
-<a href="/nis2.html" style="color:#4A5A69;text-decoration:none">NIS2</a><a href="/dora.html" style="color:#4A5A69;text-decoration:none">DORA</a><a href="/gdpr.html" style="color:#4A5A69;text-decoration:none">GDPR</a><a href="/eu-ai-act.html" style="color:#4A5A69;text-decoration:none">EU AI Act</a><a href="/marisk.html" style="color:#4A5A69;text-decoration:none">MaRisk</a>
-</div>
-<div style="display:flex;flex-direction:column">
-<span style="color:#215675;font-weight:700">Standards</span>
-<a href="/iso-27001.html" style="color:#4A5A69;text-decoration:none">ISO 27001</a><a href="/iso-22301.html" style="color:#4A5A69;text-decoration:none">ISO 22301</a><a href="/iso-42001.html" style="color:#4A5A69;text-decoration:none">ISO 42001</a><a href="/pci-dss.html" style="color:#4A5A69;text-decoration:none">PCI DSS</a>
-</div>
-<div style="display:flex;flex-direction:column">
-<span style="color:#215675;font-weight:700">Training</span>
-<a href="/training/index.html" style="color:#4A5A69;text-decoration:none">All courses</a>
-</div>
-<div style="display:flex;flex-direction:column">
-<span style="color:#215675;font-weight:700">Company</span>
-<a href="/#contact" style="color:#4A5A69;text-decoration:none">Contact</a><a href="/impressum.html" style="color:#4A5A69;text-decoration:none">Impressum</a><a href="/legal/terms.html" style="color:#4A5A69;text-decoration:none">Terms of Sale</a><a href="/legal/privacy.html" style="color:#4A5A69;text-decoration:none">Privacy Policy</a><a href="#" data-cc="show-preferencesModal" style="color:#4A5A69;text-decoration:none">Cookie Settings</a>
-</div>
-</div>
-<div style="max-width:1200px;margin:0 auto;padding:18px 32px 32px;border-top:1px solid #D3DAE0;font-size:13px;color:#6B7B89">© NexGenio LTD</div>
-</footer>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"DORA Diagnostic and Register of Information Fix","description":"DORA compliance for financial entities: a fixed-price DORA Diagnostic across all five pillars including validation of the register of information against the supervisory validation rules, a done-for-you Register Fix delivered in the authority's required format before the Q1 2027 submission, and DORA Readiness for wider gaps in ICT risk management, Article 30 third-party contracts, incident reporting and business continuity.","provider":{"@type":"Organization","name":"NexGenio LTD","url":"https://nexgenio.com"},"areaServed":["Europe","Malta"],"serviceType":"DORA Regulatory Compliance","audience":{"@type":"Audience","audienceType":"Payment institutions, e-money institutions, crypto-asset service providers, investment firms and management companies in scope of DORA"},"offers":[{"@type":"Offer","name":"DORA Diagnostic","price":"6000","priceCurrency":"EUR","description":"Gap assessment across all five DORA pillars including register of information validation. From this price, fixed on scope."},{"@type":"Offer","name":"Register Fix","price":"8000","priceCurrency":"EUR","description":"Done-for-you register remediation delivered as a validated submission package in the authority's format. From this price, fixed on scope."},{"@type":"Offer","name":"DORA Readiness","price":"18000","priceCurrency":"EUR","description":"ICT risk framework, Article 30 third-party contracts, incident classification and reporting, business continuity. From this price, fixed on scope."}]}</script>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://nexgenio.com/dora.html","name":"DORA compliance, ready for your 2027 register submission","dateModified":"2026-10-30","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"NexGenio","url":"https://nexgenio.com"},"about":{"@type":"Legislation","name":"Regulation (EU) 2022/2554 (DORA)","legislationIdentifier":"32022R2554","url":"https://eur-lex.europa.eu/eli/reg/2022/2554/oj"},"citation":["https://eur-lex.europa.eu/eli/reg/2022/2554/oj"]}</script>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nexgenio.com/"},{"@type":"ListItem","position":2,"name":"DORA","item":"https://nexgenio.com/dora.html"}]}</script>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"We already use a register tool. Do we still need this?","acceptedAnswer":{"@type":"Answer","text":"A tool checks the format. The Diagnostic checks whether your content is right — classification, links between templates, and the data from your providers."}},{"@type":"Question","name":"We have no register yet. Is it too late?","acceptedAnswer":{"@type":"Answer","text":"No, but the window is short. Starting in November or December leaves time to collect provider data before the first-quarter deadlines."}},{"@type":"Question","name":"Which format does our authority require?","acceptedAnswer":{"@type":"Answer","text":"It depends on the authority — xBRL-CSV, plain CSV or the authority's template. We deliver in the format yours requires."}},{"@type":"Question","name":"What does the DORA Diagnostic cost?","acceptedAnswer":{"@type":"Answer","text":"From €6,000, fixed price, including register validation. You know the price before we start."}},{"@type":"Question","name":"Do you work with our existing advisers or tools?","acceptedAnswer":{"@type":"Answer","text":"Yes. We fill the gap between the tool and your team."}}]}</script>
-
+<section class="w book"><div class="in" style="border-top:1px solid var(--rule);padding-top:88px"><div><h2>Know where your DORA programme stands.</h2><p>A short call establishes your scope, the state of your register and the right first step, with a fixed price for it.</p></div><a class="btn" href="https://calendly.com/toby-nexgenio/scope_check" target="_blank" rel="noopener" data-lead="dora_scope_call" data-lead-position="closing">Book a 20-minute scope call</a></div></section>
+</main>
+<footer id="contact"><div class="w"><div class="g"><div><div class="d">NexGenio</div><p>Operational resilience and security, integrated.</p></div>
+<div><b>Services</b><a href="/strategy.html">Strategy</a><a href="/architecture.html">Architecture</a><a href="/implementation.html">Implementation</a><a href="/integration.html">Integration</a><a href="/vciso.html">vCISO</a></div>
+<div><b>Obligations</b><a href="/nis2.html">NIS2</a><a href="/dora.html">DORA</a><a href="/gdpr.html">GDPR</a><a href="/eu-ai-act.html">EU AI Act</a><a href="/marisk.html">MaRisk</a></div>
+<div><b>Standards</b><a href="/iso-27001.html">ISO 27001</a><a href="/iso-22301.html">ISO 22301</a><a href="/iso-42001.html">ISO 42001</a><a href="/pci-dss.html">PCI DSS</a></div>
+<div><b>Training</b><a href="/training/index.html">All courses</a></div>
+<div><b>Company</b><a href="/#contact">Contact</a><a href="/impressum.html">Impressum</a><a href="/legal/terms.html">Terms of Sale</a><a href="/legal/privacy.html">Privacy Policy</a><a href="#" data-cc="show-preferencesModal">Cookie Settings</a></div></div>
+<div class="c">© NexGenio LTD</div></div></footer>
+<script>
+(function(){var s=document.getElementById('fig'),L=[['ICT risk','management'],['Incidents'],['Resilience','testing'],['Third-party','risk'],['Information','sharing']];
+function d(first){var b=s.parentNode.getBoundingClientRect(),W=b.width,H=b.height,m=innerWidth<=820,n=m||W<500,X=W*.5,t=m?40:128,J=H*(m?.64:.62),E=H-(m?64:104),fs=m?13.5:n?14:17,h='';
+L.forEach(function(l,i){var x=W*(.09+i*.205),y0=t+fs*1.2+14;
+h+='<path class="strand" pathLength="1" style="animation-delay:'+i*.08+'s" d="M'+x+' '+y0+' C'+x+' '+(y0+(J-y0)*.6)+' '+X+' '+(y0+(J-y0)*.4)+' '+X+' '+(J+6)+'"/>';
+h+='<text text-anchor="middle" style="font-size:'+fs+'px" x="'+x+'" y="'+t+'">'+(l[1]?l[0]+'<tspan x="'+x+'" dy="'+fs*1.2+'">'+l[1]+'</tspan>':'<tspan dy="'+fs*1.2+'">'+l[0]+'</tspan>')+'</text>'});
+h+='<path class="one" pathLength="1" d="M'+X+' '+J+' V'+E+'"/><circle cx="'+X+'" cy="'+E+'" r="19" fill="#fff" stroke="#F08019" stroke-width="11"/><text text-anchor="middle" style="font-size:'+(m?21:26)+'px;font-weight:800" x="'+X+'" y="'+(E+(m?48:56))+'">One ICT risk framework</text>';
+s.setAttribute('viewBox','0 0 '+W+' '+H);s.innerHTML=h;if(!first)s.querySelectorAll('path').forEach(function(p){p.style.animation='none'})}
+d(1);var w=innerWidth;addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;d()}});if(document.fonts)document.fonts.ready.then(function(){d(1)})})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "DORA compliance and external ICT risk function", "description": "DORA compliance for financial entities: an external ICT risk function working as the second line, a fixed-price DORA Diagnostic across all five pillars including validation of the register of information, DORA Readiness for ICT risk management, Article 30 contracts, incident reporting and business continuity, and a done-for-you Register Fix in the authority's required format.", "provider": {"@type": "Organization", "name": "NexGenio LTD", "url": "https://nexgenio.com"}, "areaServed": ["Europe", "Malta"], "serviceType": "DORA Regulatory Compliance", "audience": {"@type": "Audience", "audienceType": "Payment institutions, e-money institutions, crypto-asset service providers, investment firms and management companies in scope of DORA"}, "offers": [{"@type": "Offer", "name": "DORA Diagnostic", "price": "6000", "priceCurrency": "EUR", "description": "Gap assessment across all five DORA pillars including register of information validation. From this price, fixed on scope."}, {"@type": "Offer", "name": "Register Fix", "price": "8000", "priceCurrency": "EUR", "description": "Done-for-you register remediation delivered as a validated submission package in the authority's format. From this price, fixed on scope."}, {"@type": "Offer", "name": "DORA Readiness", "price": "18000", "priceCurrency": "EUR", "description": "ICT risk framework, Article 30 third-party contracts, incident classification and reporting, business continuity. From this price, fixed on scope."}, {"@type": "Offer", "name": "External ICT risk function", "description": "Ongoing second-line ICT risk function: framework and risk register, risk assessment and challenge, third-party risk and register maintenance, reporting to the management body. Priced after the Diagnostic."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://nexgenio.com/dora.html", "name": "DORA compliance, built and run with you", "dateModified": "2026-12-23", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "NexGenio", "url": "https://nexgenio.com"}, "about": {"@type": "Legislation", "name": "Regulation (EU) 2022/2554 (DORA)", "legislationIdentifier": "32022R2554", "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"}, "citation": ["https://eur-lex.europa.eu/eli/reg/2022/2554/oj"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexgenio.com/"}, {"@type": "ListItem", "position": 2, "name": "DORA", "item": "https://nexgenio.com/dora.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can the ICT risk function be external?", "acceptedAnswer": {"@type": "Answer", "text": "DORA allows financial entities to use external undertakings to verify compliance with the ICT risk requirements, in line with the sector rules that apply to them. Your firm stays fully responsible. We settle with you, before we start, which tasks we take on and which stay in-house, so the set-up fits your size and your supervisor's expectations."}}, {"@type": "Question", "name": "Does our firm need a control function for ICT risk?", "acceptedAnswer": {"@type": "Answer", "text": "DORA asks every financial entity other than microenterprises to assign responsibility for managing and overseeing ICT risk to a control function with an appropriate level of independence. Firms under the simplified framework in Article 16 follow a lighter set of rules. The scope call establishes which side you are on."}}, {"@type": "Question", "name": "We already use a register tool. Do we still need this?", "acceptedAnswer": {"@type": "Answer", "text": "A tool checks the format. The Diagnostic checks whether your content is right: classification, links between templates, and the data from your providers."}}, {"@type": "Question", "name": "We have no register yet. Is it too late?", "acceptedAnswer": {"@type": "Answer", "text": "No, but the window is short. The reference date is 31 December 2026 and national collections run in the first quarter of 2027, so provider data needs to be collected now."}}, {"@type": "Question", "name": "Which format does our authority require?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the authority: xBRL-CSV, plain CSV or the authority's template. We deliver in the format yours requires."}}, {"@type": "Question", "name": "What does the Diagnostic cost?", "acceptedAnswer": {"@type": "Answer", "text": "From €6,000, fixed price, including register validation. You know the price before we start."}}, {"@type": "Question", "name": "Do you work with our existing advisers or tools?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We fill the gap between the tool and your team."}}]}</script>
 </body>
 </html>
