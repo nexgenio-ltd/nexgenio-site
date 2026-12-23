@@ -938,11 +938,11 @@ Regulated organisations need accountable security leadership from day one. A vir
 Read more about our [virtual CISO and ISMS ownership services](/vciso.html) and [ISO/IEC 27001](/iso-27001.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
   },
   {
-    title: "One engineer. Four roles. One open door.",
+    title: "Four eyes, one rule, most of the risk covered",
     slug: "segregation-of-duties-iso-27001-nis2-dora",
     publishedDate: "2026-12-23",
     excerpt: "Marco requested the firewall change, approved it, deployed it and signed it off in the quarterly review. Every step was documented. Nobody else ever looked. Segregation of duties is the oldest control in security, and the one small teams quietly drop first.",
-    metaTitle: "One engineer, four roles: segregation of duties in ISO 27001, NIS2 and DORA",
+    metaTitle: "Four eyes, one rule: segregation of duties in ISO 27001, NIS2 and DORA",
     metaDescription: "A practical look at segregation of duties: why one person holding request, approval, execution and review is a risk, how small teams solve it, and where ISO/IEC 27001, DORA and the NIS2 rules require it.",
 
     body: `It is 23:40 on a Thursday. Marco, the senior network engineer, gets a call from the sales team. A partner cannot reach the new customer portal, and the launch is at nine.
@@ -1001,11 +1001,11 @@ It also scales up. Separate people within a process, and you have segregation of
 Build segregation of duties into one management system with [ISO 27001 implementation](/iso-27001.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
   },
   {
-    title: "Green for two years. Then the restore failed.",
+    title: "The three lines every management system stands on",
     slug: "three-lines-of-defence-every-management-system",
     publishedDate: "2026-12-23",
     excerpt: "The quarterly board slide was green for two years. Then a ransomware attack showed that backups had not been tested since the migration. The team that ran the backups had also reported on them. The three lines model exists for exactly this, and it is far more than a DORA requirement.",
-    metaTitle: "Green for two years: the three lines of defence beyond DORA",
+    metaTitle: "The three lines every management system stands on: ISO 27001, NIS2 and DORA",
     metaDescription: "Why the three lines model is a foundation for ISO/IEC 27001, ISO 22301, ISO/IEC 42001, NIS2 and DORA, told through a ransomware story, and how an external risk function fills the second line when there is no risk department.",
 
     body: `For two years the board of a mid-sized logistics company saw the same slide every quarter. Backup and recovery: green.
@@ -1066,11 +1066,11 @@ Back to the logistics company. A second line would not have run a single backup.
 See how an external second line works in practice on our [vCISO page](/vciso.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
   },
   {
-    title: "The 400,000 euro answer to a free question",
+    title: "Buy what protects you",
     slug: "independent-advice-separate-from-implementation",
     publishedDate: "2026-12-23",
     excerpt: "The municipal utility asked its IT provider how to meet NIS2. Two weeks later it had a 400,000 euro proposal, built almost entirely from the provider's own products. Maybe it was the right answer. The utility had no way to tell.",
-    metaTitle: "The 400,000 euro answer: why security advice and implementation belong apart",
+    metaTitle: "Buy what protects you: independent security advice, separate from implementation",
     metaDescription: "Why security advice and implementation work best in separate hands: a story from a municipal utility, the hidden sales interest in bundled advice, and what independent requirements, evaluation and acceptance give you.",
 
     body: `The head of IT at a municipal utility had a simple question. The utility now falls under NIS2. What do we need to do?
@@ -1127,11 +1127,11 @@ NexGenio advises and steers on the client side. Implementation partners deliver.
 Read more about [independent third-party selection and risk](/third-party.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
   },
   {
-    title: "The supervisor's third question",
+    title: "The board that answered all three questions",
     slug: "external-governance-board-in-control",
     publishedDate: "2026-12-23",
     excerpt: "The supervisor asked three questions. Who decides on cyber risk? Who owns each major risk? How do you know it works? The CEO answered the first in a sentence. The second took a week. The third had no answer at all.",
-    metaTitle: "The supervisor's third question: how a board proves it is in control",
+    metaTitle: "The board that answered all three questions: external governance and board control",
     metaDescription: "A board meeting with a supervisor, three questions and one uncomfortable silence. What NIS2, DORA and the ISO standards expect from management, and how external governance gives a board decision rights, risk ownership and evidence of control.",
 
     body: `The meeting was scheduled for an hour. The supervisor opened with three questions.
