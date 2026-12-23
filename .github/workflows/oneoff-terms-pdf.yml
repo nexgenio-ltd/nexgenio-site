@@ -1,0 +1,20 @@
+name: One-off terms PDF
+on:
+  push:
+    branches: [oneoff-remove-terms-pdf]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Copy the public PDF
+        run: |
+          curl -sSf -o terms-of-sale-v0.1-draft.pdf https://assets.nexgenio.com/legal/terms-of-sale-v0.1-draft.pdf
+          file terms-of-sale-v0.1-draft.pdf; sha256sum terms-of-sale-v0.1-draft.pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: terms-pdf
+          path: terms-of-sale-v0.1-draft.pdf
+          retention-days: 1
