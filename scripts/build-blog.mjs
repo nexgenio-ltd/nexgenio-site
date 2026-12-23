@@ -7,6 +7,7 @@ import { writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { Marked } from "marked";
 import { baseNav } from "../partials/nav.mjs";
+import { footer } from "../partials/footer.mjs";
 
 const STRAPI_URL = process.env.STRAPI_URL || "https://nexgenio.com/cms";
 const STRAPI_TOKEN = process.env.STRAPI_TOKEN;
@@ -157,22 +158,6 @@ function htmlHead(title, description, extra = "") {
 
 const header = `\n${baseNav}`;
 
-const footer = `
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand"><div class="footer-brand-text"><div class="fn">NexGenio LTD</div><div class="ft">Compliance by design.</div></div></div>
-      <div class="footer-cols">
-        <div class="footer-col"><h5>Training</h5><a href="/training/index.html">Courses</a><a href="/training/index.html#schedule">Live schedule</a></div>
-        <div class="footer-col"><h5>Company</h5><a href="/#about">About</a><a href="/#contact">Contact</a></div>
-        <div class="footer-col"><h5>Legal</h5><a href="/legal/terms.html">Terms of Sale</a><a href="/legal/privacy.html">Privacy Policy</a></div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; ${new Date().getFullYear()} NexGenio LTD. All rights reserved.</p>
-    </div>
-  </div>
-</footer>`;
 
 // ── Helpers ─────────────────────────────────────────────────────────
 function esc(s) {

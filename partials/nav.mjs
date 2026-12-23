@@ -10,7 +10,22 @@
  * from .hi to header so the logo's left edge aligns with .inn content.
  */
 
-const navAlignCss = `<style id="nav-align">header{padding:0 32px}.hi{padding-left:0;padding-right:0}.brand .pecb-mark{height:35px;width:auto;display:inline;object-fit:contain}@media(max-width:520px){header{padding:0 20px}}.hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px;flex-direction:column;justify-content:center;gap:5px;z-index:102}.hamburger span{display:block;width:24px;height:2.5px;background:#215675;border-radius:2px;transition:transform .3s,opacity .3s}.hamburger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}.mobile-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:2px solid #e6eef3;box-shadow:0 4px 16px rgba(33,86,117,.1);padding:16px 32px;z-index:101}.mobile-menu.open{display:flex;flex-direction:column;gap:0}.mobile-menu a{color:#215675;text-decoration:none;font-size:17px;font-weight:600;padding:14px 0;border-bottom:1px solid #e6eef3}.mobile-menu a:last-child{border-bottom:none}.mobile-menu a:hover,.mobile-menu a:active{color:#f6911b}@media(max-width:1060px){header nav{gap:16px!important}header nav a{font-size:15px!important;white-space:nowrap}}@media(max-width:900px){body{overflow-wrap:break-word}img,video,iframe{max-width:100%;height:auto}header nav{display:none!important}.hamburger{display:flex}.brand-divider,.pecb-mark{display:none!important}}@media(max-width:520px){.mobile-menu{padding:12px 20px}}</style>`;
+const navAlignCss = `<style id="nav-align">@font-face{font-family:"Red Hat Display";src:url(/tokens/fonts/red-hat-display-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}@font-face{font-family:"Red Hat Text";src:url(/tokens/fonts/red-hat-text-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-display:swap}
+header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid #D3DCE3!important;box-shadow:none!important;padding:0 40px!important}
+header .hi{max-width:1200px;margin:0 auto;padding:0!important;height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+header .brand{display:flex;align-items:center;gap:18px;flex:none}header .brand img:first-child{width:208px;height:auto;display:block;margin-left:-8px}
+header .brand .brand-divider{width:1px;height:38px;background:#D3DCE3}header .brand .pecb-mark{height:33px;width:auto;display:block;object-fit:contain}
+header nav{display:flex;align-items:center;gap:30px;font-family:"Red Hat Display",Arial,sans-serif}
+header nav a{color:#215675;text-decoration:none;font-size:17px;font-weight:700;letter-spacing:0;white-space:nowrap;padding:10px 0;border-bottom:3px solid transparent}
+header nav a:hover{color:#215675;border-color:#F08019}
+header nav a.cta{background:#F08019;color:#162f40;font-weight:800;padding:14px 22px;border:0;border-radius:4px;line-height:1}header nav a.cta:hover{background:#ff9636;color:#162f40}
+.hamburger{display:none;background:none;border:none;cursor:pointer;padding:10px;flex-direction:column;justify-content:center;gap:5px;z-index:102}
+.hamburger span{display:block;width:26px;height:2.5px;background:#215675;border-radius:2px;transition:transform .3s,opacity .3s}.hamburger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mobile-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:2px solid #D3DCE3;padding:12px 24px 24px;z-index:101;max-height:calc(100vh - 76px);overflow:auto}.mobile-menu.open{display:flex;flex-direction:column}
+.mobile-menu a{font-family:"Red Hat Display",Arial,sans-serif;color:#215675;text-decoration:none;font-size:20px;font-weight:700;padding:14px 0;border-bottom:1px solid #D3DCE3}.mobile-menu a.cta{background:#F08019;color:#162f40;font-weight:800;text-align:center;border:0;border-radius:4px;margin-top:18px}
+@media(max-width:1120px){header .brand .brand-divider,header .brand .pecb-mark{display:none}header nav{gap:22px}header nav a{font-size:16px}}
+@media(max-width:980px){header nav{display:none!important}.hamburger{display:flex}header{padding:0 24px!important}header .hi{height:76px}header .brand img:first-child{width:186px}body{overflow-wrap:break-word}img,video,iframe{max-width:100%}}
+</style>`;
 
 const mobileMenuJs = `<script>(function(){var b=document.querySelector('.hamburger'),m=document.querySelector('.mobile-menu');if(!b||!m)return;b.addEventListener('click',function(e){e.stopPropagation();b.classList.toggle('open');m.classList.toggle('open')});m.addEventListener('click',function(){b.classList.remove('open');m.classList.remove('open')});document.addEventListener('click',function(e){if(!b.contains(e.target)&&!m.contains(e.target)){b.classList.remove('open');m.classList.remove('open')}});})()</script>`;
 
@@ -35,7 +50,7 @@ const ccLang = {
         { title: 'Necessary', description: 'These cookies are essential for the website to function. They cannot be disabled.', linkedCategory: 'necessary' },
         { title: 'Analytics', description: 'We use Google Analytics 4 and Microsoft Clarity to understand how visitors interact with the website. These tools collect anonymised usage data (page views, clicks, scroll depth) to help us improve site content and structure. They only activate after you consent.', linkedCategory: 'analytics' },
         { title: 'Marketing', description: 'Marketing cookies are used to track visitors across websites to display relevant advertisements. No marketing tools are currently active.', linkedCategory: 'marketing' },
-        { title: 'More information', description: 'For questions about our cookie policy, please <a href="/#contact">contact us</a>. You can change your preferences at any time using the Cookie Settings link in the footer.' },
+        { title: 'More information', description: 'For questions about our cookie policy, please <a href="/contact.html">contact us</a>. You can change your preferences at any time using the Cookie Settings link in the footer.' },
       ],
     },
   },
@@ -57,7 +72,7 @@ const ccLang = {
         { title: 'Nécessaires', description: 'Ces cookies sont indispensables au fonctionnement du site. Ils ne peuvent pas être désactivés.', linkedCategory: 'necessary' },
         { title: 'Mesure d’audience', description: 'Nous utilisons Google Analytics 4 et Microsoft Clarity pour comprendre comment les visiteurs utilisent le site. Ces outils collectent des données d’usage anonymisées (pages vues, clics, profondeur de défilement) afin d’améliorer le contenu et la structure du site. Ils ne s’activent qu’après votre consentement.', linkedCategory: 'analytics' },
         { title: 'Marketing', description: 'Les cookies marketing servent à suivre les visiteurs d’un site à l’autre afin d’afficher des publicités pertinentes. Aucun outil marketing n’est actuellement actif.', linkedCategory: 'marketing' },
-        { title: 'Plus d’informations', description: 'Pour toute question sur notre politique en matière de cookies, <a href="/#contact">contactez-nous</a>. Vous pouvez modifier vos préférences à tout moment via le lien Paramètres des cookies en pied de page.' },
+        { title: 'Plus d’informations', description: 'Pour toute question sur notre politique en matière de cookies, <a href="/contact.html">contactez-nous</a>. Vous pouvez modifier vos préférences à tout moment via le lien Paramètres des cookies en pied de page.' },
       ],
     },
   },
@@ -113,25 +128,27 @@ export const baseNav = `<!-- NAV -->${navAlignCss}
 <header>
   <div class="hi">
     <a href="/" class="brand">
-      <img src="/tokens/logo.jpg" alt="NexGenio" width="230">
+      <img src="/tokens/logo.jpg" alt="NexGenio" width="208">
     </a>
     <nav>
-      <a href="/">Home</a>
       <a href="/#advisory">Advisory</a>
+      <a href="/risk.html">Risk</a>
       <a href="/training/index.html">Academy</a>
+      <a href="/geniothek.html">GenioThek</a>
       <a href="/insights/index.html">Insights</a>
       <a href="/about.html">About</a>
-      <a href="/#contact">Contact</a>
+      <a href="/contact.html" class="cta">Contact</a>
     </nav>
     <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
   <div class="mobile-menu">
-    <a href="/">Home</a>
     <a href="/#advisory">Advisory</a>
-      <a href="/training/index.html">Academy</a>
+    <a href="/risk.html">Risk</a>
+    <a href="/training/index.html">Academy</a>
+    <a href="/geniothek.html">GenioThek</a>
     <a href="/insights/index.html">Insights</a>
-      <a href="/about.html">About</a>
-    <a href="/#contact">Contact</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html" class="cta">Contact</a>
   </div>
 </header>
 ${mobileMenuJs}${cookieConsentBlock}<script src="/tokens/nxg-events.js"></script><!-- /NAV -->`;
@@ -140,58 +157,62 @@ export const trainingNav = `<!-- NAV -->${navAlignCss}
 <header>
   <div class="hi">
     <a href="/" class="brand">
-      <img src="/tokens/logo.jpg" alt="NexGenio" width="230">
+      <img src="/tokens/logo.jpg" alt="NexGenio" width="208">
       <div class="brand-divider"></div>
-      <img src="https://assets.nexgenio.com/PECB/logo/PNG/PECB_Logo_RedWhite_Tagline@2x.png" alt="PECB — Where Excellence Meets Recognition" class="pecb-mark" height="35">
+      <img src="https://assets.nexgenio.com/PECB/logo/PNG/PECB_Logo_RedWhite_Tagline@2x.png" alt="PECB — Where Excellence Meets Recognition" class="pecb-mark" height="33">
     </a>
     <nav>
-      <a href="/">Home</a>
       <a href="/#advisory">Advisory</a>
+      <a href="/risk.html">Risk</a>
       <a href="/training/index.html">Academy</a>
+      <a href="/geniothek.html">GenioThek</a>
       <a href="/insights/index.html">Insights</a>
       <a href="/about.html">About</a>
-      <a href="/#contact">Contact</a>
+      <a href="/contact.html" class="cta">Contact</a>
     </nav>
     <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
   <div class="mobile-menu">
-    <a href="/">Home</a>
     <a href="/#advisory">Advisory</a>
-      <a href="/training/index.html">Academy</a>
+    <a href="/risk.html">Risk</a>
+    <a href="/training/index.html">Academy</a>
+    <a href="/geniothek.html">GenioThek</a>
     <a href="/insights/index.html">Insights</a>
-      <a href="/about.html">About</a>
-    <a href="/#contact">Contact</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html" class="cta">Contact</a>
   </div>
 </header>
 ${mobileMenuJs}${cookieConsentBlock}<script src="/tokens/nxg-events.js"></script><!-- /NAV -->`;
 
-/* French training pages. The labels and the consent copy are French; the hrefs
-   stay English on purpose, because the catalogue behind them is English. */
+/* French training pages: French labels and consent copy; most pages behind the links are English. */
 export const trainingNavFr = `<!-- NAV -->${navAlignCss}
 <header>
   <div class="hi">
     <a href="/" class="brand">
-      <img src="/tokens/logo.jpg" alt="NexGenio" width="230">
+      <img src="/tokens/logo.jpg" alt="NexGenio" width="208">
       <div class="brand-divider"></div>
-      <img src="https://assets.nexgenio.com/PECB/logo/PNG/PECB_Logo_RedWhite_Tagline@2x.png" alt="PECB — Where Excellence Meets Recognition" class="pecb-mark" height="35">
+      <img src="https://assets.nexgenio.com/PECB/logo/PNG/PECB_Logo_RedWhite_Tagline@2x.png" alt="PECB — Where Excellence Meets Recognition" class="pecb-mark" height="33">
     </a>
     <nav>
-      <a href="/">Accueil</a>
       <a href="/#advisory">Conseil</a>
+      <a href="/risk.html">Risques</a>
       <a href="/training/fr/index.html">Catalogue</a>
+      <a href="/geniothek.html">GenioThek</a>
       <a href="/insights/index.html">Analyses</a>
       <a href="/about.html">À propos</a>
-      <a href="/#contact">Contact</a>
+      <a href="/contact.html" class="cta">Contact</a>
     </nav>
     <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
   <div class="mobile-menu">
-    <a href="/">Accueil</a>
     <a href="/#advisory">Conseil</a>
-      <a href="/training/fr/index.html">Catalogue</a>
+    <a href="/risk.html">Risques</a>
+    <a href="/training/fr/index.html">Catalogue</a>
+    <a href="/geniothek.html">GenioThek</a>
     <a href="/insights/index.html">Analyses</a>
     <a href="/about.html">À propos</a>
-    <a href="/#contact">Contact</a>
+    <a href="/contact.html" class="cta">Contact</a>
   </div>
 </header>
 ${mobileMenuJs}${cookieConsent('fr')}<script src="/tokens/nxg-events.js"></script><!-- /NAV -->`;
+

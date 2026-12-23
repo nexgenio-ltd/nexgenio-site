@@ -12,6 +12,7 @@ import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { baseNav, trainingNav, trainingNavFr } from "../partials/nav.mjs";
+import { footer } from "../partials/footer.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -61,6 +62,11 @@ const langOf = (relPath) => (relPath.startsWith("training/fr/") ? "fr" : "en");
 // Match either <!-- NAV -->...<!-- /NAV --> (re-run) or bare <header>...</header> (first run)
 const NAV_RE = /<!-- NAV -->[\s\S]*?<!-- \/NAV -->|<header>[\s\S]*?<\/header>/;
 
+// Same for the footer.
+const FOOTER_RE = /<!-- FOOTER -->[\s\S]*?<!-- \/FOOTER -->|<footer[\s>][\s\S]*?<\/footer>/;
+// Pages that carry their own older styles get the shared look laid over them.
+const GUIDE = '<link rel="stylesheet" href="/tokens/guide.css">';
+
 let count = 0;
 
 for (const dir of DIRS) {
@@ -85,7 +91,9 @@ for (const dir of DIRS) {
       continue;
     }
 
-    html = html.replace(NAV_RE, nav);
+    const usesSiteCss = html.includes("/tokens/site.css");
+    html = html.replace(NAV_RE, () => (usesSiteCss ? nav : nav.replace("<!-- NAV -->", "<!-- NAV -->" + GUIDE)));
+    html = html.replace(FOOTER_RE, () => footer);
     writeFileSync(filePath, html);
     count++;
     console.log(`  ${isTraining ? "T" : "✓"} ${relPath}`);
