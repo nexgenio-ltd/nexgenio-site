@@ -1,0 +1,39 @@
+/* Lays the shared look over pages that still carry their own older styles. */
+:root{--t:#215675;--o:#F08019;--tm:#2d6e94;--tl:#D3DCE3;--bg:#EEF3F6;--lg:#46586a}
+body{font-family:"Red Hat Text",Arial,sans-serif!important;color:#46586a;font-size:17px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,.st,.price,.band-price{font-family:"Red Hat Display",Arial,sans-serif!important;letter-spacing:-.015em}
+.hero{padding:88px 40px 84px!important;text-align:left!important;background:linear-gradient(150deg,#162f40 0%,#215675 60%,#2d6e94 100%)!important}
+.hero>*{max-width:1200px;margin-left:auto!important;margin-right:auto!important}
+.hero h1{font-size:clamp(38px,5vw,68px)!important;line-height:1.04!important;letter-spacing:-.03em;font-weight:800!important;color:#fff;margin-bottom:26px!important;max-width:1200px!important}
+.hero h1 em,.hero h1 .hl{color:#fff!important;font-style:normal;white-space:normal!important}
+.hero p{font-size:20px!important;line-height:1.5!important;color:#E3ECF2!important;max-width:1200px!important;padding-right:max(0px,calc(100% - 720px))}
+.hero .tags{justify-content:flex-start!important;gap:8px 0!important}.hero .tag{font-size:16px!important;font-weight:600;letter-spacing:0!important;text-transform:none!important}.hero .tag:first-child{padding-left:0!important}
+.hero .cta-pair{justify-content:flex-start!important}
+.hero>a.btn{margin-left:max(0px,calc((100% - 1200px)/2))!important;margin-right:0!important}
+.btn{font-family:"Red Hat Display",Arial,sans-serif!important;font-weight:800!important;font-size:18px!important;letter-spacing:0!important;color:#162f40;border-radius:4px!important}
+.st{font-size:clamp(30px,3.4vw,44px)!important;font-weight:800!important;line-height:1.1!important}
+.sl{font-size:16px!important;font-weight:700!important;letter-spacing:0!important;text-transform:none!important;color:#A85200!important}
+.ss{font-size:19px!important;line-height:1.55!important;color:#46586a!important}
+.card,.step,.article-card,.nl-box{box-shadow:none!important;border-radius:0!important;border:0!important;border-top:3px solid #215675!important;background:transparent!important;padding:24px 0 12px!important}
+a.card:hover,.article-card:hover{transform:none!important}a.card:hover h3,.article-card:hover h3{text-decoration:underline;text-decoration-color:#F08019;text-decoration-thickness:3px;text-underline-offset:5px}
+.card h3,.article-card h3{font-size:22px!important;font-weight:800!important;line-height:1.22!important}.step h4{font-size:20px!important;font-weight:800!important}
+.card p,.step p,.article-card p,.card ul li{font-size:16.5px!important;line-height:1.55!important;color:#46586a!important}
+.step-n{color:#A85200!important;opacity:1!important;font-size:20px!important}
+.chip{font-size:14px!important;letter-spacing:0!important;text-transform:none!important;border-radius:3px!important}
+.view-link{font-size:16px!important;color:#A85200!important}
+.card-date{font-size:15px!important}
+.grid2,.grid3,.grid4{gap:36px 44px!important}
+.cta-band{background:#fff!important;border-top:1px solid #D3DCE3;text-align:left!important;padding:88px 40px 104px!important}.cta-band>*{max-width:1200px;margin-left:auto!important;margin-right:auto!important}
+.cta-band h2{color:#215675!important;font-size:clamp(30px,3.6vw,46px)!important;font-weight:800!important;line-height:1.1}.cta-band p{color:#46586a!important;font-size:19px!important;padding-right:max(0px,calc(100% - 720px))}
+.cta-band>a.btn{margin-left:max(0px,calc((100% - 1200px)/2))!important}.cta-band>div{justify-content:flex-start!important}
+@media(max-width:820px){.hero{padding:64px 24px 60px!important}.cta-band{padding:64px 24px 76px!important}.hero p,.cta-band p{padding-right:0}}
+/* one left edge for all content */
+section{padding-left:40px!important;padding-right:40px!important}
+section>.inn{margin-left:max(0px,calc((100% - 1200px)/2))!important;margin-right:0!important}
+.hero .btn.ghost,.hero .btn.alt2{color:#fff!important}
+/* links to the services behind a guide */
+.gl{padding:88px 40px!important;border-top:1px solid #D3DCE3;background:#fff!important}.gl>div{max-width:1200px;margin:0 auto}.gl h2{font-size:clamp(28px,3vw,38px);font-weight:800;color:#215675;line-height:1.1;margin-bottom:32px}
+.gl a{display:grid;grid-template-columns:300px 1fr 28px;gap:32px;align-items:center;padding:24px 0;border-top:1px solid #D3DCE3;text-decoration:none;color:#46586a}.gl a:last-child{border-bottom:1px solid #D3DCE3}
+.gl a strong{font-family:"Red Hat Display",Arial,sans-serif;font-size:22px;font-weight:800;color:#215675;line-height:1.25}.gl a span{font-size:18px}.gl a:hover strong{text-decoration:underline;text-decoration-color:#F08019;text-decoration-thickness:3px;text-underline-offset:5px}
+.gl svg{width:24px;height:24px;stroke:#215675;fill:none;stroke-width:2.5}
+@media(max-width:820px){section{padding-left:24px!important;padding-right:24px!important}.gl{padding:64px 24px!important}.gl a{grid-template-columns:1fr 24px;gap:4px 16px}.gl a span{grid-row:2;grid-column:1/3}}
