@@ -243,6 +243,49 @@ ${footer}
 }
 
 // ── Article page ────────────────────────────────────────────────────
+// ── Guides and tools, matched to the article topic ─────────────
+const TOOLS = {
+  doraMap: ["/dora-mapping.html", "DORA to ISO 27001 mapping", "All 41 RTS articles against ISO 27001, ISO 22301 and PCI DSS.", "Open the mapping"],
+  register: ["/dora-register-of-information.html", "DORA register of information", "Guide to the 15 templates, with a free Excel data-collection sheet.", "Read the guide"],
+  art16: ["/dora-article-16.html", "DORA Article 16", "The simplified framework and who qualifies.", "Read the guide"],
+  scope: ["/nis2.html", "NIS2 scope test", "Three questions on whether NIS2 applies to you.", "Take the test"],
+  nis2Map: ["/nis2-iso-27001-mapping.html", "NIS2 to ISO 27001 mapping", "All 49 requirements against eleven frameworks.", "Open the mapping"],
+  board: ["/nis2-board-training.html", "NIS2 board training", "What Article 20(2) asks of your management body.", "See the session"],
+};
+function toolsFor(a) {
+  if (/pecb/i.test(a.slug)) return [];
+  const about = (re) => re.test(a.title) || ((a.body || "").match(new RegExp(re.source, "gi")) || []).length >= 3;
+  const dora = about(/\bDORA\b/i);
+  const nis2 = about(/\bNIS ?2\b|Cyberbeveiligingswet/i);
+  if (dora && nis2) return [TOOLS.doraMap, TOOLS.nis2Map, TOOLS.scope];
+  if (dora) return [TOOLS.register, TOOLS.doraMap, TOOLS.art16];
+  if (nis2) return [TOOLS.scope, TOOLS.nis2Map, TOOLS.board];
+  return [];
+}
+function toolsSection(a) {
+  const tools = toolsFor(a);
+  if (!tools.length) return "";
+  return `
+<section>
+  <div class="inn">
+    <div class="sl">Guides and tools</div>
+    <div class="st">Goes together with</div>
+    <div class="article-grid">${tools
+      .map(
+        ([href, title, text, cta]) => `
+      <a href="${href}" class="article-card">
+        <h3>${title}</h3>
+        <p>${text}</p>
+        <span class="view-link">${cta} &rarr;</span>
+      </a>`
+      )
+      .join("")}
+    </div>
+  </div>
+</section>
+`;
+}
+
 function buildArticle(a, all = []) {
   const bodyHtml = marked.parse(a.body || "");
   const related = all.filter((x) => x.slug !== a.slug).slice(0, 3);
@@ -328,7 +371,7 @@ ${bodyHtml}
     </div>
   </div>
 </section>
-${relatedHtml}
+${toolsSection(a)}${relatedHtml}
 ${footer}
 
 <script type="application/ld+json">${articleJsonLd}</script>
