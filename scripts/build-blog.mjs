@@ -206,17 +206,17 @@ function buildIndex(articles) {
     `<link rel="canonical" href="${BLOG_URL}/index.html">`,
     `<meta property="og:type" content="website">`,
     `<meta property="og:site_name" content="NexGenio">`,
-    `<meta property="og:title" content="Insights | NexGenio">`,
-    `<meta property="og:description" content="Insights and updates from NexGenio — compliance, cybersecurity, and AI governance.">`,
+    `<meta property="og:title" content="Blog: DORA, NIS2 and ISO Analysis | NexGenio">`,
+    `<meta property="og:description" content="Articles on DORA, NIS2, ISO 27001 and AI governance: practical analysis of what the rules ask and how organisations put them into practice.">`,
     `<meta property="og:image" content="https://assets.nexgenio.com/brand/logo.png">`,
     `<meta property="og:url" content="${BLOG_URL}/index.html">`,
     `<meta name="twitter:card" content="summary_large_image">`,
-    `<meta name="twitter:title" content="Insights | NexGenio">`,
-    `<meta name="twitter:description" content="Insights and updates from NexGenio — compliance, cybersecurity, and AI governance.">`,
+    `<meta name="twitter:title" content="Blog: DORA, NIS2 and ISO Analysis | NexGenio">`,
+    `<meta name="twitter:description" content="Articles on DORA, NIS2, ISO 27001 and AI governance: practical analysis of what the rules ask and how organisations put them into practice.">`,
     `<meta name="twitter:image" content="https://assets.nexgenio.com/brand/logo.png">`,
   ].join("\n  ");
 
-  return `${htmlHead("Insights", "Insights and updates from NexGenio — compliance, cybersecurity, and AI governance.", indexOg)}
+  return `${htmlHead("Blog: DORA, NIS2 and ISO Analysis", "Articles on DORA, NIS2, ISO 27001 and AI governance: practical analysis of what the rules ask and how organisations put them into practice.", indexOg)}
 <body>
 ${header}
 
