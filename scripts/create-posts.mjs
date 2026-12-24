@@ -854,22 +854,22 @@ Read more about the [EU AI Act](/eu-ai-act.html) and [ISO/IEC 42001](/iso-42001.
     title: "Security leadership on demand: when a virtual CISO is the right call",
     slug: "virtual-ciso-security-leadership-on-demand",
     publishedDate: "2026-12-13",
-    excerpt: "Many organisations need accountable security leadership before they can justify a full-time CISO. A virtual CISO owns the strategy, the risk, the management system and the board reporting, on a cadence sized to the organisation.",
+    excerpt: "Many organisations need security leadership before they can justify a full-time CISO. A virtual CISO leads the strategy, the risk process, the management system and the board reporting, while senior management stays accountable.",
     metaTitle: "Virtual CISO: security leadership on demand for regulated organisations",
-    metaDescription: "What a virtual CISO owns, when the model fits, how it runs week to week, how it meets NIS2 and DORA management obligations, and how it keeps an ISO/IEC 27001 management system alive between audits.",
+    metaDescription: "What a virtual CISO leads, when the model fits, how it runs week to week, how it meets NIS2 and DORA management obligations, and how it keeps an ISO/IEC 27001 management system alive between audits.",
 
-    body: `A company with 120 employees learns that it falls within the scope of NIS2. The board wants a named person accountable for cybersecurity, a risk picture it can understand and a plan it can approve.
+    body: `A company with 120 employees learns that it falls within the scope of NIS2. The board is accountable for cybersecurity. It wants a named person to lead it, a risk picture it can understand and a plan it can approve.
 
 The IT manager runs infrastructure and support and has no time for governance. A full-time CISO would take months to hire, and the salary is hard to justify for the size of the firm. The board needs leadership now, at a scale that fits.
 
 That is the gap a virtual CISO fills.
 
-## What a virtual CISO owns
+## What a virtual CISO leads
 
-A virtual CISO is an experienced security leader who works for the organisation part-time or on a defined cadence, usually through an advisory firm. The role carries real ownership:
+A virtual CISO is an experienced security leader who works for the organisation part-time or on a defined cadence, usually through an advisory firm. Accountability stays with senior management and cannot be delegated. The virtual CISO leads the work behind it:
 
 - **Strategy:** a security strategy derived from the business strategy, with priorities and a budget the board approves
-- **Risk:** the risk assessment, the risk register and the treatment decisions, with clear risk owners in the business
+- **Risk:** the risk assessment, the risk register and the treatment proposals, decided by clear risk owners in the business
 - **The management system:** policies, controls, internal audits and management reviews, kept current
 - **Board reporting:** a regular report the board can read, with the few numbers that show whether risk is going up or down
 - **Incidents and crises:** a defined role in incident response and in the crisis team
@@ -881,7 +881,7 @@ The virtual CISO leads and decides within an agreed mandate. Operational work st
 The virtual model works best when several of these are true:
 
 1. The organisation has roughly 50 to 500 employees, or a small security function inside a larger group.
-2. A regulation or a customer demand has created a need for accountable security leadership.
+2. A regulation or a customer demand has created a need for security leadership.
 3. The security programme needs structure more than daily hands-on effort.
 4. The board wants experience across many organisations and audits.
 5. The firm plans to build its own security function and wants it set up well first.
@@ -909,16 +909,16 @@ For financial entities, DORA places the ultimate responsibility for ICT risk wit
 
 ## Keeping the management system alive between audits
 
-Certification is a starting point. The real test comes in the months between audits, when daily business pulls attention away. An ISO/IEC 27001 management system stays alive when someone owns its routines:
+Certification is a starting point. The real test comes in the months between audits, when daily business pulls attention away. An ISO/IEC 27001 management system stays alive when someone leads its routines:
 
 - Risk reviews on a fixed cycle and whenever the business changes
 - Control owners who know their controls and produce evidence as they work
 - Internal audits that look for weaknesses before the certification body does
 - A management review that leads to decisions and budget
 
-A virtual CISO owns those routines. The result shows in the surveillance audit: findings shrink, and the system improves year on year.
+A virtual CISO leads those routines. The result shows in the surveillance audit: findings shrink, and the system improves year on year.
 
-Earlier posts describe what happens without that ownership: a system can be [certified, audited and passed with no governance behind it](/blog/certified-audited-passed-no-governance.html), and [a €300,000 project can end on a shelf](/blog/300k-shelf-what-was-missing.html).
+Earlier posts describe what happens without that leadership: a system can be [certified, audited and passed with no governance behind it](/blog/certified-audited-passed-no-governance.html), and [a €300,000 project can end on a shelf](/blog/300k-shelf-what-was-missing.html).
 
 ## Choosing a virtual CISO
 
@@ -933,9 +933,9 @@ Independence deserves special attention. A virtual CISO who also sells products 
 
 ## Leadership sized to the organisation
 
-Regulated organisations need accountable security leadership from day one. A virtual CISO provides it at the scale the organisation needs today, builds the management system that carries it, and prepares the ground for the internal team that follows.
+Regulated organisations need security leadership from day one, with senior management accountable for the result. A virtual CISO provides it at the scale the organisation needs today, builds the management system that carries it, and prepares the ground for the internal team that follows.
 
-Read more about our [virtual CISO and ISMS ownership services](/vciso.html) and [ISO/IEC 27001](/iso-27001.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
+Read more about our [virtual CISO and ISMS leadership services](/vciso.html) and [ISO/IEC 27001](/iso-27001.html), or [book a short scoping call](https://calendly.com/toby-nexgenio/scope_check).`
   },
   {
     title: "Four eyes, one rule, most of the risk covered",
