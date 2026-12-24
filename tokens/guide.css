@@ -46,3 +46,11 @@ section.gl svg{width:24px;height:24px;stroke:#215675;fill:none;stroke-width:2.5}
 .breadcrumb{max-width:1280px!important;padding-left:40px!important;padding-right:40px!important}
 .legal-content{max-width:1280px!important;padding-left:40px!important;padding-right:40px!important}.legal-content>*{max-width:760px}
 @media(max-width:820px){.course-hero,.intro-frame,.accordion,.related,.breadcrumb,.legal-content{padding-left:24px!important;padding-right:24px!important}}
+/* content runs to the same right edge as the menu; running text keeps a readable line */
+section>.inn,section>.inn.read{max-width:1200px!important}
+section>.inn>.prose,section>.inn>p,section>.inn>.ss{max-width:820px}
+.tools{top:88px!important}
+.article-grid{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))!important}
+.lf{margin-left:0!important;margin-right:0!important;max-width:1200px!important}
+.diff{text-align:left!important}.diff>*{max-width:1200px!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
+.tools input[type=text],.tools input[type=search]{flex:1 1 100%!important;width:100%!important;max-width:none!important;box-sizing:border-box!important;margin-right:0!important}
