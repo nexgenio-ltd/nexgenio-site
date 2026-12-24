@@ -246,7 +246,7 @@ ${footer}
 // ── Guides and tools, matched to the article topic ─────────────
 const TOOLS = {
   doraMap: ["/dora-mapping.html", "DORA to ISO 27001 mapping", "All 41 RTS articles against ISO 27001, ISO 22301 and PCI DSS.", "Open the mapping"],
-  register: ["/dora-register-of-information.html", "DORA register of information", "Guide to the 15 templates, with a free Excel data-collection sheet.", "Read the guide"],
+  register: ["/dora-register-of-information.html", "DORA register of information", "The 15 templates, validation and submission explained.", "Read the guide"],
   art16: ["/dora-article-16.html", "DORA Article 16", "The simplified framework and who qualifies.", "Read the guide"],
   scope: ["/nis2.html", "NIS2 scope test", "Three questions on whether NIS2 applies to you.", "Take the test"],
   nis2Map: ["/nis2-iso-27001-mapping.html", "NIS2 to ISO 27001 mapping", "All 49 requirements against eleven frameworks.", "Open the mapping"],
