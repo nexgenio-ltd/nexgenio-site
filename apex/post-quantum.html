@@ -128,6 +128,15 @@
     .chips a,.chips span{display:inline-block;background:var(--tl);color:var(--t);font-size:14px;font-weight:700;padding:8px 16px;border-radius:4px;text-decoration:none}
     .chips a:hover{background:#d5e3ec}
   </style>
+<style>
+    .faq-item{border-bottom:1px solid var(--tl)}
+    .faq-item summary{font-size:16px;font-weight:600;color:var(--t);padding:20px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary::after{content:"+";font-size:22px;color:var(--o);flex-shrink:0}
+    .faq-item[open] summary::after{content:"−"}
+    .faq-item .faq-a{font-size:15px;color:#444;line-height:1.8;padding:0 0 22px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why start before quantum computers can break encryption?", "acceptedAnswer": {"@type": "Answer", "text": "Data recorded today can be decrypted later. Information that has to stay confidential for many years is therefore already exposed."}}, {"@type": "Question", "name": "Which dates should we plan for?", "acceptedAnswer": {"@type": "Answer", "text": "The EU roadmap names first steps by the end of 2026, critical infrastructure migrated by the end of 2030 and all migrations completed by the end of 2035."}}, {"@type": "Question", "name": "What is the first step?", "acceptedAnswer": {"@type": "Answer", "text": "The cryptographic inventory. It shows where encryption is used, what it protects and which systems depend on it."}}, {"@type": "Question", "name": "Does this affect our suppliers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Much of your encryption sits in products and services you buy. Supplier readiness is assessed, and the requirements go into procurement and contracts. See third-party risk."}}]}</script>
 </head>
 <body>
 
@@ -407,6 +416,19 @@ try{if(typeof CookieConsent!=='undefined'&&CookieConsent.acceptedService('ga4','
           <li><a href="https://www.cisa.gov/sites/default/files/2024-09/Strategy-for-Migrating-to-Automated-PQC-Discovery-and-Inventory-Tools.pdf" target="_blank" rel="noopener">Strategy for Migrating to Automated PQC Discovery and Inventory Tools</a><span class="src">CISA, August 2024</span><p>Automated discovery to build and maintain the cryptographic inventory.</p></li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="inn read">
+    <div class="sl">Questions</div>
+    <h2 class="st">Questions we are asked</h2>
+    <div>
+<details class="faq-item"><summary>Why start before quantum computers can break encryption?</summary><div class="faq-a">Data recorded today can be decrypted later. Information that has to stay confidential for many years is therefore already exposed.</div></details>
+<details class="faq-item"><summary>Which dates should we plan for?</summary><div class="faq-a">The EU roadmap names first steps by the end of 2026, critical infrastructure migrated by the end of 2030 and all migrations completed by the end of 2035.</div></details>
+<details class="faq-item"><summary>What is the first step?</summary><div class="faq-a">The cryptographic inventory. It shows where encryption is used, what it protects and which systems depend on it.</div></details>
+<details class="faq-item"><summary>Does this affect our suppliers?</summary><div class="faq-a">Yes. Much of your encryption sits in products and services you buy. Supplier readiness is assessed, and the requirements go into procurement and contracts. See <a href="/third-party.html">third-party risk</a>.</div></details>
     </div>
   </div>
 </section>
